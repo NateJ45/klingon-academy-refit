@@ -81,10 +81,6 @@ I started with the Okinawa, my favorite ship in the game. Eleven ships have new 
     <td><img src="pictures/photon-torpedo.jpg" alt="Photon torpedo, before and after"><br><b>Photon torpedoes.</b> They used to be flat pictures. Now they're glowing balls of light.</td>
   </tr>
   <tr valign="top">
-    <td><img src="pictures/plasma.webp" alt="Light, medium and heavy plasma torpedoes hitting a dreadnought's shields"><br><b>Plasma torpedoes.</b> The Romulans fire them in three sizes: gold is light, violet is medium and green is heavy. They splash over your shields, with lightning crawling around in the plasma.</td>
-    <td><img src="pictures/plasma-field.webp" alt="A heavy plasma torpedo coming apart as it flies"><br><b>Outrun one!</b> A plasma torpedo gets weaker the longer it flies, and now you can see it. The field around it tears open until nothing is left. The second half of this clip is in slow motion.</td>
-  </tr>
-  <tr valign="top">
     <td><img src="pictures/battle-damage.jpg" alt="Battle damage, before and after"><br><b>Battle damage.</b> Shoot a hole in a ship and you see decks, beams and glowing metal inside.</td>
     <td><img src="pictures/explosion.jpg" alt="Ship explosion, before and after"><br><b>Explosions.</b> A new fireball and shock ring, and the debris is made from pieces of the ship herself.</td>
   </tr>
@@ -100,6 +96,21 @@ I started with the Okinawa, my favorite ship in the game. Eleven ships have new 
   </tr>
 </table>
 </details>
+
+### Plasma torpedoes
+
+The Romulans fire these in three sizes: gold is light, violet is medium and green is heavy. The first three clips are in slow motion.
+
+<table>
+  <tr valign="top">
+    <td width="50%"><img src="pictures/plasma.webp" alt="Light, medium and heavy plasma torpedoes leaving three Romulan ships"><br><b>Three sizes.</b> The Gladius fires a light one, a Centurion a medium one, and a Warbird a heavy one.</td>
+    <td width="50%"><img src="pictures/plasma-shields.webp" alt="Light, medium and heavy plasma torpedoes hitting a dreadnought's shields"><br><b>On the shields.</b> The plasma splashes over them, and a torn wave races on toward the engines. The bigger the torpedo, the farther it gets.</td>
+  </tr>
+  <tr valign="top">
+    <td><img src="pictures/plasma-hull.webp" alt="Light, medium and heavy plasma torpedoes hitting bare hull, and the burns they leave"><br><b>On bare hull.</b> The torpedo bursts, a blast wave rolls out, and lightning jumps across the plating. The burns stay for the whole mission.</td>
+    <td><img src="pictures/plasma-field.webp" alt="A heavy plasma torpedo coming apart as it flies"><br><b>Outrun one!</b> A plasma torpedo gets weaker the longer it flies, and now you can see it. The field around it tears open until nothing is left. The second half of this clip is in slow motion.</td>
+  </tr>
+</table>
 
 ### Shield hits and scorch marks
 
@@ -222,6 +233,8 @@ This is my to-do list, not a promise. The order can change, and I don't have dat
 
 ### December 27, 2026
 
+- **Just added: new plasma hits.** A torn wave of plasma races across the shields. On bare hull you get a blast wave, lightning, and burns that stay.
+- **New sounds** for the plasma torpedoes and the radiation cannon.
 - **A new main menu and simulator.** Pick a ship from any race, put together both sides, choose a battlefield, and fight.
 - **The Gladius is in the game.** She's the second Romulan ship with a new model.
 - **New plasma torpedoes**, light, medium and heavy. They splash over your shields, and they come apart when they fly too far.
