@@ -174,10 +174,11 @@ This is my to-do list, not a promise. The order can change, and I don't have dat
 - A cleaned-up intro video
 
 **After that**
-1. A remastered main menu and simulator
+1. A remastered main menu and simulator. *They're the first things you see, and then something you can play with.*
 2. **A playable demo**
 
 **And on the list**
+- Starting on the campaign missions
 - More enemy captains with something to say: Klingon, Gorn, Tholian and Sha'kurian
 - Smarter enemies
 - More space hazards
