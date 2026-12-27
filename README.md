@@ -17,7 +17,7 @@ I'm remastering **Klingon Academy**, with new ship models, weapons, shields, exp
 Somebody on Reddit asked if there's a repo to follow. Now there is!
 
 > [!NOTE]
-> **Can I play it yet?** Not yet. There's no download and no code here for now, just pictures, the film and news. A playable demo is planned once the main menu and the simulator are remastered, and I'll post it here when it's ready. You'll need **your own copy of the original game** to run it.
+> **Can I play it yet?** Not yet. There's no download and no code here for now, just pictures, the film and news. A playable demo is planned, and I'll post it here when it's ready. The new main menu and simulator had to come first, and those are in the game now. You'll need **your own copy of the original game** to run it.
 
 **On this page:** [The film](#the-film) · [Before and after](#before-and-after) · [What's in the game today](#whats-in-the-game-today) · [What's next](#whats-next) · [News](#news) · [How to follow](#how-to-follow)
 
@@ -31,11 +31,11 @@ The Okinawa and the little science ship Grissom are on a quiet cruise when the K
 
 ## Before and after
 
-In the before and after pictures, the original game is on top and mine is below. They all come from the running game. Click one to see it bigger.
+In the before and after pictures, the original game is on top and mine is below. They all come from the running game. In some of the newer ones only the ship or the sky is different, and then the picture says so. Click one to see it bigger.
 
 ### The ships
 
-I started with the Okinawa, my favorite ship in the game. Six ships are done so far.
+I started with the Okinawa, my favorite ship in the game. Eleven ships have new models so far, if you count all four Clydesdales.
 
 <table>
   <tr valign="top">
@@ -50,6 +50,10 @@ I started with the Okinawa, my favorite ship in the game. Six ships are done so 
     <td><img src="pictures/grissom.jpg" alt="U.S.S. Grissom, before and after"><br><b>U.S.S. Grissom.</b> The little science ship from <i>Star Trek III</i>, with rounder hulls and sharper windows.</td>
     <td><img src="pictures/preax.jpg" alt="Romulan escort Preax, before and after"><br><b>Preax.</b> A small Romulan escort, and the first Romulan ship to get a new model.</td>
   </tr>
+  <tr valign="top">
+    <td><img src="pictures/gladius.jpg" alt="Romulan frigate Gladius, before and after"><br><b>Gladius.</b> The Preax's bigger sister, with new hull plating and rows of lit windows. She fires the new plasma torpedoes.</td>
+    <td><img src="pictures/clydesdales.jpg" alt="The four Clydesdale freighters and tankers, before and after"><br><b>The Clydesdales.</b> Starfleet's freighters and tankers, in two sizes. Shoot a hole in one and you see rooms and girders inside.</td>
+  </tr>
 </table>
 
 ### Weapons and effects
@@ -62,6 +66,10 @@ I started with the Okinawa, my favorite ship in the game. Six ships are done so 
   <tr valign="top">
     <td><img src="pictures/phasers.jpg" alt="Phaser hit, before and after"><br><b>Phasers.</b> A bright core, sparks and light on the hull.</td>
     <td><img src="pictures/photon-torpedo.jpg" alt="Photon torpedo, before and after"><br><b>Photon torpedoes.</b> They used to be flat pictures. Now they're glowing balls of light.</td>
+  </tr>
+  <tr valign="top">
+    <td><img src="pictures/plasma.webp" alt="Light, medium and heavy plasma torpedoes hitting a dreadnought's shields"><br><b>Plasma torpedoes.</b> The Romulans fire them in three sizes: gold is light, violet is medium and green is heavy. They splash over your shields, with lightning crawling around in the plasma.</td>
+    <td><img src="pictures/plasma-field.webp" alt="A heavy plasma torpedo coming apart as it flies"><br><b>Outrun one!</b> A plasma torpedo gets weaker the longer it flies, and now you can see it. The field around it tears open until nothing is left. The second half of this clip is in slow motion.</td>
   </tr>
   <tr valign="top">
     <td><img src="pictures/battle-damage.jpg" alt="Battle damage, before and after"><br><b>Battle damage.</b> Shoot a hole in a ship and you see decks, beams and glowing metal inside.</td>
@@ -99,6 +107,10 @@ Every kind of weapon hits the shields in its own way. Phasers sizzle, disruptor 
 
 <table>
   <tr valign="top">
+    <td width="50%"><img src="pictures/star-sky.jpg" alt="The star sky, before and after"><br><b>The star sky.</b> It used to be blurry. Now the gas has fine detail, and the stars are small and sharp.</td>
+    <td width="50%"><img src="pictures/star-skies.jpg" alt="Four more star skies, before and after"><br><b>More skies.</b> The look changes from system to system. Some are full of gas and stars, and some are almost black.</td>
+  </tr>
+  <tr valign="top">
     <td width="50%"><img src="pictures/qonos.jpg" alt="Qo'noS, before and after"><br><b>Qo'noS.</b> The Klingon homeworld looked a lot like Earth. Now it's green, with city lights on the night side.</td>
     <td width="50%"><img src="pictures/suns.jpg" alt="A sun, before and after"><br><b>The suns.</b> In the original you could count the corners. Now they're round, and the surface moves.</td>
   </tr>
@@ -128,8 +140,6 @@ The original was quite sparse when it came to dangers in space, so I'm adding so
 
 Nebulae, gas giants, asteroid belts and suns also break up your viewscreen, each in its own way.
 
-*The star sky in these three clips is from my next build.*
-
 ### Atmospheric entry
 
 ![The Okinawa burning into the atmosphere of Qo'noS, first the original game beside the Refit, then a close-up of the straining shield](pictures/atmospheric-entry.webp)
@@ -151,14 +161,26 @@ In the original you could fly into a planet's atmosphere, but you only got some 
 <p align="center"><img src="pictures/alerts.jpg" width="70%" alt="Ship displays of all six races at green, yellow and red alert"></p>
 </details>
 
+### The menus
+
+The first things you see, and then something you can play with.
+
+<table>
+  <tr valign="top">
+    <td width="50%"><img src="pictures/main-menu.jpg" alt="The main menu, before and after"><br><b>Main menu.</b> A new steel emblem, and buttons you can read. Under them, a line tells you what each one does.</td>
+    <td width="50%"><img src="pictures/simulator.jpg" alt="The simulator, before and after"><br><b>Simulator.</b> Pick a ship from any race and turn her around with the mouse. Put up to eight ships on each side, choose your battlefield, and fight.</td>
+  </tr>
+</table>
+
 ## What's in the game today
 
 It's still very much a work in progress, but everything on this list is already in the game on my PC.
 
-- **Six rebuilt ships:** the Okinawa, the Lexington, the Grissom, the K't'inga, the Bird of Prey and the Preax. The rest of the fleet still has its original look for now.
-- **New weapon effects:** phasers, photon torpedoes and disruptors, each with its own shield hits and scorch marks.
+- **Eleven rebuilt ships:** the Okinawa, the Lexington, the Grissom, the K't'inga, the Bird of Prey, the Preax, the Gladius and the four Clydesdales. The rest of the fleet still has its original look for now.
+- **New weapon effects:** phasers, photon torpedoes, plasma torpedoes and disruptors, each with its own shield hits and scorch marks.
 - **New shields, explosions, warp jumps and cloaking.**
-- **A livelier galaxy:** a green Qo'noS, new suns, and space hazards that can catch you if you're too slow.
+- **A livelier galaxy:** a new star sky, a green Qo'noS with real weather, new suns, and space hazards that can catch you if you're too slow.
+- **A new main menu and simulator.**
 - **New displays** for all six races, with order menus you can actually read and their own alert looks and sounds.
 - **Captains who talk back:** Romulan and Federation captains now speak up in the middle of a fight.
 - **Easier controls:** fly with the mouse, WASD keys, and a camera that follows your target.
@@ -168,14 +190,12 @@ It's still very much a work in progress, but everything on this list is already 
 This is my to-do list, not a promise. The order can change, and I don't have dates yet.
 
 **Working on it now**
-- The Gladius, a Romulan frigate and the Preax's bigger sister, with new plasma torpedoes
-- A brand new star sky
 - Regula I, the science station from *The Wrath of Khan*
+- The rest of the menus: the pause menu, the options, the save page and the debriefing after a mission
 - A cleaned-up intro video
 
 **After that**
-1. A remastered main menu and simulator. *They're the first things you see, and then something you can play with.*
-2. **A playable demo**
+- **A playable demo**
 
 **And on the list**
 - Starting on the campaign missions
@@ -189,7 +209,14 @@ This is my to-do list, not a promise. The order can change, and I don't have dat
 
 ### December 27, 2026
 
-- Ships burn their way into an atmosphere now, and Qo'noS has clouds, storms and city lights.
+- **A new main menu and simulator.** Pick a ship from any race, put together both sides, choose a battlefield, and fight.
+- **The Gladius is in the game.** She's the second Romulan ship with a new model.
+- **New plasma torpedoes**, light, medium and heavy. They splash over your shields, and they come apart when they fly too far.
+- **A brand new star sky.** The look changes from system to system.
+- **Four freighters and tankers:** the Clydesdale and the Super Clydesdale.
+- **Atmospheric entry.** Ships burn their way into an atmosphere now, and Qo'noS has clouds, storms and city lights.
+
+All of this just went in, so I'm still testing it.
 
 ### December 26, 2026
 
