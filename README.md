@@ -69,6 +69,17 @@ I started with the Okinawa, my favorite ship in the game. Eleven ships have new 
   </tr>
 </table>
 
+### The stations
+
+Regula I is the first station with a new model. The little workbees that fly around her are new, too.
+
+<table>
+  <tr valign="top">
+    <td width="50%"><img src="pictures/regula.jpg" alt="Regula I science station, before and after"><br><b>Regula I.</b> The science station from <i>The Wrath of Khan</i>, with a round hull, hundreds of lit windows and glass domes.</td>
+    <td width="50%"><img src="pictures/regula-up-close.jpg" alt="The hangars of Regula I, and the station with damage"><br><b>Up close.</b> There are shuttles in one hangar and workbees in the other. I broke a few parts of her on purpose here, so you can see the rooms inside.</td>
+  </tr>
+</table>
+
 ### Weapons and effects
 
 <table>
@@ -187,12 +198,16 @@ In the original you could fly into a planet's atmosphere, but you only got some 
 
 ### The menus
 
-The first things you see, and then something you can play with.
+The first things you see, and then something you can play with. The save page and the debriefing after a mission have the new look, too.
 
 <table>
   <tr valign="top">
     <td width="50%"><img src="pictures/main-menu.jpg" alt="The main menu, before and after"><br><b>Main menu.</b> A new steel emblem, and buttons you can read. Under them, a line tells you what each one does.</td>
     <td width="50%"><img src="pictures/simulator.jpg" alt="The simulator, before and after"><br><b>Simulator.</b> Pick a ship from any race and turn her around with the mouse. Put up to eight ships on each side, choose your battlefield, and fight.</td>
+  </tr>
+  <tr valign="top">
+    <td><img src="pictures/loading-screen.jpg" alt="The loading screen, before and after"><br><b>Loading screen.</b> It shows the battlefield you picked, with your ship and the enemy's in front of it.</td>
+    <td><img src="pictures/pause-and-options.jpg" alt="The new pause menu and options"><br><b>Pause menu and options.</b> Every setting tells you what it does. If you like the original torpedoes or shields better, you can switch back to them here.</td>
   </tr>
 </table>
 
@@ -201,10 +216,11 @@ The first things you see, and then something you can play with.
 It's still very much a work in progress, but everything on this list is already in the game on my PC.
 
 - **Eleven rebuilt ships:** the Okinawa, the Lexington, the Grissom, the K't'inga, the Bird of Prey, the Preax, the Gladius and the four Clydesdales. The rest of the fleet still has its original look for now.
+- **The first rebuilt station:** Regula I, with her own shuttles and workbees.
 - **New weapon effects:** phasers, photon torpedoes, plasma torpedoes and disruptors, each with its own shield hits and scorch marks.
 - **New shields, explosions, warp jumps and cloaking.**
 - **A livelier galaxy:** a new star sky, a green Qo'noS with real weather, new suns, and space hazards that can catch you if you're too slow.
-- **A new main menu and simulator.**
+- **New menus:** the main menu, the simulator, the loading screen, the pause menu, the options, the save page and the debriefing.
 - **New displays** for all six races, with order menus you can actually read and their own alert looks and sounds.
 - **Captains who talk back:** Romulan and Federation captains now speak up in the middle of a fight.
 - **Easier controls:** fly with the mouse, WASD keys, and a camera that follows your target.
@@ -214,15 +230,16 @@ It's still very much a work in progress, but everything on this list is already 
 This is my to-do list, not a promise. The order can change, and I don't have dates yet.
 
 **Working on it now**
-- Regula I, the science station from *The Wrath of Khan*
-- The rest of the menus: the pause menu, the options, the save page and the debriefing after a mission
+- The Senator, a Romulan command cruiser. One of you asked for her on Reddit!
+- The first campaign mission
+- New black holes
 - A cleaned-up intro video
 
 **After that**
 - **A playable demo**
 
 **And on the list**
-- Starting on the campaign missions
+- The rest of the campaign missions
 - More enemy captains with something to say: Klingon, Gorn, Tholian and Sha'kurian
 - Smarter enemies
 - More space hazards
@@ -233,7 +250,9 @@ This is my to-do list, not a promise. The order can change, and I don't have dat
 
 ### December 27, 2026
 
-- **Just added: new plasma hits.** A torn wave of plasma races across the shields. On bare hull you get a blast wave, lightning, and burns that stay.
+- **Regula I is in the game.** She's the first station with a new model, and you can look right into her hangars.
+- **More new menus:** the loading screen, the pause menu, the options, the save page and the debriefing.
+- **New plasma hits.** A torn wave of plasma races across the shields. On bare hull you get a blast wave, lightning, and burns that stay.
 - **New sounds** for the plasma torpedoes and the radiation cannon.
 - **A new main menu and simulator.** Pick a ship from any race, put together both sides, choose a battlefield, and fight.
 - **The Gladius is in the game.** She's the second Romulan ship with a new model.
