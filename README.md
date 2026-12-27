@@ -56,6 +56,19 @@ I started with the Okinawa, my favorite ship in the game. Eleven ships have new 
   </tr>
 </table>
 
+#### The Lexington up close
+
+<table>
+  <tr valign="top">
+    <td width="50%"><img src="pictures/lexington-front.jpg" alt="The U.S.S. Lexington from the front"><br>From the front, with her name and number lit up.</td>
+    <td width="50%"><img src="pictures/lexington-behind.jpg" alt="The U.S.S. Lexington from behind"><br>From behind, with the impulse engines and both nacelles.</td>
+  </tr>
+  <tr valign="top">
+    <td><img src="pictures/lexington-below.jpg" alt="The U.S.S. Lexington from below"><br>From below in a turn, with the deflector and thrusters glowing.</td>
+    <td><img src="pictures/lexington-damage.jpg" alt="The U.S.S. Lexington losing a piece of her saucer"><br>A chunk of her saucer blowing out.</td>
+  </tr>
+</table>
+
 ### Weapons and effects
 
 <table>
