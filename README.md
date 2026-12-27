@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="pictures/refit-shipyards-seal.png" width="300" alt="The Refit Shipyards seal: Starfleet Command, Refit Corps of Engineers. The U.S.S. Okinawa seen from above, half blueprint and half finished ship.">
+</p>
+
 # Klingon Academy: Refit
 
 **A fan remaster of *Star Trek: Klingon Academy*, running in the original game engine from 2000.**
