@@ -1,0 +1,211 @@
+# Klingon Academy: Refit
+
+**A fan remaster of *Star Trek: Klingon Academy*, running in the original game engine from 2000.**
+
+<p align="center">
+  <a href="https://www.reddit.com/r/StarTrekStarships/comments/1yu3a2o/"><img src="pictures/film.jpg" width="100%" alt="The U.S.S. Okinawa and the U.S.S. Grissom in space. Click to watch the film The Okinawa's Last Stand."></a>
+</p>
+
+Hey everyone, and welcome aboard! 🖖
+
+I'm remastering **Klingon Academy**, with new ship models, weapons, shields, explosions and more. Believe it or not, it all runs in the original game engine. It was quite robust for its time, we just didn't have the horsepower to make it go. *We sure do now!*
+
+Somebody on Reddit asked if there's a repo to follow. Now there is!
+
+> [!NOTE]
+> **Can I play it yet?** Not yet. There's no download and no code here for now, just pictures, the film and news. A playable demo is planned once the main menu and the simulator are remastered, and I'll post it here when it's ready. You'll need **your own copy of the original game** to run it.
+
+**On this page:** [The film](#the-film) · [Before and after](#before-and-after) · [What's in the game today](#whats-in-the-game-today) · [What's next](#whats-next) · [News](#news) · [How to follow](#how-to-follow)
+
+## The film
+
+**The Okinawa's Last Stand** is a short film made inside the game itself, about two minutes long.
+
+The Okinawa and the little science ship Grissom are on a quiet cruise when the Klingons spring an ambush. The Grissom loses an engine, so the Okinawa turns back alone to buy her time to escape. There's no dialogue, only sound effects, so turn the sound on.
+
+**[▶ Watch it on Reddit](https://www.reddit.com/r/StarTrekStarships/comments/1yu3a2o/)**. *ENGAGE!*
+
+## Before and after
+
+In the before and after pictures, the original game is on top and mine is below. They all come from the running game. Click one to see it bigger.
+
+### The ships
+
+I started with the Okinawa, my favorite ship in the game. Six ships are done so far.
+
+<table>
+  <tr valign="top">
+    <td width="50%"><img src="pictures/okinawa.jpg" alt="U.S.S. Okinawa, before and after"><br><b>U.S.S. Okinawa.</b> Her windows, hatches and phaser mounts are real parts of the ship now, not just painted on.</td>
+    <td width="50%"><img src="pictures/lexington.jpg" alt="U.S.S. Lexington, before and after"><br><b>U.S.S. Lexington.</b> Her class has only ever appeared in this game, so I kept its shape and added the detail it never had.</td>
+  </tr>
+  <tr valign="top">
+    <td><img src="pictures/ktinga.jpg" alt="K't'inga battlecruiser, before and after"><br><b>K't'inga battlecruiser.</b> New hull plating, a layered command section and a torpedo tube that glows.</td>
+    <td><img src="pictures/bird-of-prey.jpg" alt="B'rel Bird of Prey, before and after"><br><b>B'rel Bird of Prey.</b> The feathers on her wings were a blurry picture. Now they're layered plates.</td>
+  </tr>
+  <tr valign="top">
+    <td><img src="pictures/grissom.jpg" alt="U.S.S. Grissom, before and after"><br><b>U.S.S. Grissom.</b> The little science ship from <i>Star Trek III</i>, with rounder hulls and sharper windows.</td>
+    <td><img src="pictures/preax.jpg" alt="Romulan escort Preax, before and after"><br><b>Preax.</b> A small Romulan escort, and the first Romulan ship to get a new model.</td>
+  </tr>
+</table>
+
+### Weapons and effects
+
+<table>
+  <tr valign="top">
+    <td width="50%"><img src="pictures/warp.webp" alt="The Okinawa jumping to warp"><br><b>Warp.</b> The grilles light up, flash white at the jump, and the stars turn into rainbow streaks like in the movies.</td>
+    <td width="50%"><img src="pictures/cloak.webp" alt="A K't'inga cloaking and decloaking"><br><b>Cloak.</b> The K't'inga ripples apart into red, green and blue, fades into the nebula, and comes back.</td>
+  </tr>
+  <tr valign="top">
+    <td><img src="pictures/phasers.jpg" alt="Phaser hit, before and after"><br><b>Phasers.</b> A bright core, sparks and light on the hull.</td>
+    <td><img src="pictures/photon-torpedo.jpg" alt="Photon torpedo, before and after"><br><b>Photon torpedoes.</b> They used to be flat pictures. Now they're glowing balls of light.</td>
+  </tr>
+  <tr valign="top">
+    <td><img src="pictures/battle-damage.jpg" alt="Battle damage, before and after"><br><b>Battle damage.</b> Shoot a hole in a ship and you see decks, beams and glowing metal inside.</td>
+    <td><img src="pictures/explosion.jpg" alt="Ship explosion, before and after"><br><b>Explosions.</b> A new fireball and shock ring, and the debris is made from pieces of the ship herself.</td>
+  </tr>
+</table>
+
+<details>
+<summary><b>More effects:</b> losing an engine, thrusters</summary>
+<br>
+<table>
+  <tr valign="top">
+    <td width="50%"><img src="pictures/losing-an-engine.jpg" alt="The Okinawa losing an engine, before and after"><br><b>Losing an engine.</b> It breaks away in one piece, and blue plasma streams out of the torn pylon.</td>
+    <td width="50%"><img src="pictures/thrusters.jpg" alt="Thrusters in a hard turn, before and after"><br><b>Thrusters.</b> Small jets fire at the edge of the saucer in a hard turn.</td>
+  </tr>
+</table>
+</details>
+
+### Shield hits and scorch marks
+
+Every kind of weapon hits the shields in its own way. Phasers sizzle, disruptor bolts crack them like glass, and torpedo fire spreads out flat. Once the shields are gone, every weapon leaves its mark on the hull, and those marks stay for the whole mission.
+
+<table>
+  <tr valign="top">
+    <td width="50%"><img src="pictures/shield-hits.webp" alt="Disruptor bolts hitting the Okinawa's shields until they fail"><br><b>Shields failing.</b> When a side gives out, it burns away. The next shot lands on the hull.</td>
+    <td width="50%"><img src="pictures/scorch-marks.webp" alt="A radiation cannon burning a scar into the Lexington"><br><b>Scorch marks.</b> The Preax's radiation cannon hits the Lexington. Lightning crawls over the hull and burns in a scar that glows and cools down.</td>
+  </tr>
+  <tr valign="top">
+    <td><img src="pictures/shields.jpg" alt="Torpedo hitting the shields, before and after"><br><b>Shields.</b> They used to look like blue mist. Now they flare right where the hit lands.</td>
+    <td><img src="pictures/battle-scars.jpg" alt="Battle scars, before and after"><br><b>Battle scars.</b> The same shots were fired at both ships. The original hull shows nothing.</td>
+  </tr>
+</table>
+
+### Space
+
+<table>
+  <tr valign="top">
+    <td width="50%"><img src="pictures/qonos.jpg" alt="Qo'noS, before and after"><br><b>Qo'noS.</b> The Klingon homeworld looked a lot like Earth. Now it's green, with city lights on the night side.</td>
+    <td width="50%"><img src="pictures/suns.jpg" alt="A sun, before and after"><br><b>The suns.</b> In the original you could count the corners. Now they're round, and the surface moves.</td>
+  </tr>
+</table>
+
+<details>
+<summary><b>More suns:</b> all seven kinds in one picture</summary>
+<br>
+<p align="center"><img src="pictures/seven-suns.jpg" width="70%" alt="The seven kinds of suns, with small pictures of the originals"></p>
+</details>
+
+### Space hazards
+
+The original was quite sparse when it came to dangers in space, so I'm adding some. For now you'll find these in Quick Battle and in missions of their own.
+
+<table>
+  <tr>
+    <td><img src="pictures/pulsar.webp" alt="A pulsar's beam rolling over the Okinawa's shields"><br><b>The pulsar.</b> Its two beams sweep around like a lighthouse, one turn every five seconds, and you have to fly between them. It's the newest one, and I'm still testing it.</td>
+  </tr>
+  <tr>
+    <td><img src="pictures/sensors-out.webp" alt="The sensor scope full of static after a pulsar's beam hits the Okinawa"><br><b>No signal.</b> Get caught without shields, and each pass knocks out one of your systems for a few seconds. Here it's the sensors: the scope turns to static, and you lose your target.</td>
+  </tr>
+  <tr>
+    <td><img src="pictures/solar-flare.webp" alt="A solar flare reaching the ship"><br><b>Solar flares.</b> Your science officer spots one building, and then you've got a few seconds to get out of its way. If you don't, it slams into your shields, like it does to the K't'inga here. Enemy captains try to dodge it, too.</td>
+  </tr>
+</table>
+
+Nebulae, gas giants, asteroid belts and suns also break up your viewscreen, each in its own way.
+
+*The star sky in these three clips is from my next build.*
+
+### Atmospheric entry
+
+![The Okinawa burning into the atmosphere of Qo'noS, first the original game beside the Refit, then a close-up of the straining shield](pictures/atmospheric-entry.webp)
+
+In the original you could fly into a planet's atmosphere, but you only got some fog and a flicker of your shields. Now the air burns. The fire builds with your speed and with how deep you go, the shields strain at full impulse, and without shields the bare hull burns instead. Qo'noS has weather now, too: clouds you fly through, storms with lightning, sunsets, and city lights on the night side.
+
+### The displays
+
+<table>
+  <tr valign="top">
+    <td width="50%"><img src="pictures/displays.jpg" alt="The displays, before and after"><br><b>Displays you can read.</b> See the tiny text at the lower left of the old picture? That's the order menu. Now you can actually read it.</td>
+    <td width="50%"><img src="pictures/six-races.jpg" alt="The new displays of all six races"><br><b>Six races.</b> Klingon, Starfleet, Romulan, Gorn, Sha'kurian and Tholian each have their own style.</td>
+  </tr>
+</table>
+
+<details>
+<summary><b>Red alert!</b> The displays at green, yellow and red alert</summary>
+<br>
+<p align="center"><img src="pictures/alerts.jpg" width="70%" alt="Ship displays of all six races at green, yellow and red alert"></p>
+</details>
+
+## What's in the game today
+
+It's still very much a work in progress, but everything on this list is already in the game on my PC.
+
+- **Six rebuilt ships:** the Okinawa, the Lexington, the Grissom, the K't'inga, the Bird of Prey and the Preax. The rest of the fleet still has its original look for now.
+- **New weapon effects:** phasers, photon torpedoes and disruptors, each with its own shield hits and scorch marks.
+- **New shields, explosions, warp jumps and cloaking.**
+- **A livelier galaxy:** a green Qo'noS, new suns, and space hazards that can catch you if you're too slow.
+- **New displays** for all six races, with order menus you can actually read and their own alert looks and sounds.
+- **Captains who talk back:** Romulan and Federation captains now speak up in the middle of a fight.
+- **Easier controls:** fly with the mouse, WASD keys, and a camera that follows your target.
+
+## What's next
+
+This is my to-do list, not a promise. The order can change, and I don't have dates yet.
+
+**Working on it now**
+- The Gladius, a Romulan frigate and the Preax's bigger sister, with new plasma torpedoes
+- A brand new star sky
+- Regula I, the science station from *The Wrath of Khan*
+- A cleaned-up intro video
+
+**After that**
+1. A remastered main menu and simulator
+2. **A playable demo**
+
+**And on the list**
+- More enemy captains with something to say: Klingon, Gorn, Tholian and Sha'kurian
+- Smarter enemies
+- More space hazards
+- New gas giants, rings and nebulae
+- More ships!
+
+## News
+
+### December 27, 2026
+
+- Ships burn their way into an atmosphere now, and Qo'noS has clouds, storms and city lights.
+
+### December 26, 2026
+
+- **The film is out!** Thanks for all the upvotes and comments on Reddit.
+- **The Preax is in the game.** She's the first Romulan ship with a new model, and her radiation cannon burns a glowing scar into the hull.
+- **New displays for all six races**, plus readable order menus, a round scope and a picture of your target.
+- **New suns and the first solar flares.** Your science officer warns you, and then you've got a few seconds to get out of the way.
+- **Enemy captains talk now**, Romulans and Federation first.
+- **Just added, still testing:** a pulsar.
+
+## How to follow
+
+- Click **Watch** at the top of this page, then **Custom**, then **Releases**. GitHub will tell you when I post an update.
+- Click **⭐ Star** to find this page again.
+- Is there a ship you'd love to see next? Tell me [on Reddit](https://www.reddit.com/r/StarTrekStarships/comments/1yu3a2o/).
+
+## Good to know
+
+- **Bring your own copy.** Nothing from the original game's files will be shared here, now or later.
+- **Made with AI.** I'm building this together with Claude, an AI. I decide how it should look and sound, and I test it in the game. The new voices are computer-made too, and none of them copies the original cast.
+- **The original game** was made by 14 Degrees East and published by Interplay in 2000. Thanks to them, and to the fans whose patches keep it running on modern PCs.
+- **This is an unofficial fan project.** It isn't connected to or endorsed by the owners of *Star Trek* or of the original game, and all of that belongs to them.
+
+**Qapla'!** 🖖
