@@ -198,14 +198,20 @@ The Romulans fire these in three sizes: gold is light, violet is medium and gree
 
 In the original, all six races shared the same beam. Now every race pulls in its own way, with its own sound.
 
+It's all filmed in the game, but I staged the flying for the camera. The clips run a bit faster here. I'm still testing the beams.
+
 <table>
   <tr valign="top">
     <td width="50%"><img src="pictures/tractor-beams.webp" alt="The tractor beams of all six races"><br><b>Six races, six beams.</b> Starfleet, Klingon, Romulan, Gorn, Tholian and Sha'kurian. The Gorn beam wraps around you like a snake!</td>
     <td width="50%"><img src="pictures/tractor-grip.webp" alt="Tractor beams holding the U.S.S. Grissom, up close"><br><b>The grip.</b> Up close you can see how each beam grabs the hull. The poor Grissom had to try them all.</td>
   </tr>
   <tr valign="top">
-    <td><img src="pictures/emitter-lexington.webp" alt="The tractor emitter under the Lexington's keel, charging and firing"><br><b>Real emitters.</b> The original beam started somewhere in the middle of the ship. Now it comes out of a small emitter on the hull, and you can watch it charge. That part is sped up here.</td>
-    <td><img src="pictures/emitter-senator.jpg" alt="The tractor emitter under the bow of the Senator"><br><b>The Senator's emitter.</b> The Lexington, the Gladius and the Preax have theirs, too. The other ships will get them one by one.</td>
+    <td><img src="pictures/tractor-lexington.webp" alt="The Lexington's tractor beam charges, fires and holds a K't'inga"><br><b>The Lexington's emitters.</b> The original beam started somewhere in the middle of the ship. Now it comes out of a small emitter on the hull, and you can watch it charge. The harder the K't'inga fights, the brighter the beam.</td>
+    <td><img src="pictures/tractor-okinawa.webp" alt="The Okinawa's tractor beam charges, fires and holds a B'rel"><br><b>The Okinawa's emitters.</b> She has one under the keel and one on the bow of the saucer, so she can grab ships above and below her. This B'rel isn't happy about it.</td>
+  </tr>
+  <tr valign="top">
+    <td><img src="pictures/tractor-then-now.webp" alt="The original tractor beam and the new one, one after the other"><br><b>Then and now.</b> The beam from 2000, then mine.</td>
+    <td><img src="pictures/emitter-senator.jpg" alt="The tractor emitter under the bow of the Senator"><br><b>The Senator's emitter.</b> Seven ships have theirs so far: the Lexington, the Okinawa, the K't'inga, the B'rel, the Senator, the Gladius and the Preax. The others will get them one by one.</td>
   </tr>
   <tr>
     <td colspan="2"><img src="pictures/qcb.webp" width="100%" alt="The Lexington fires her QCB at a K't'inga"><br><b>The Lexington's QCB.</b> Her special weapon rides on a tractor beam: it grabs the target, then sends five pulses of plasma down the beam and all over the shields. In the original it was a plain green tube.</td>
@@ -390,7 +396,8 @@ The game still does all the rest: flying, weapons, hits, damage and cloaking.
 - **New black holes:** blue, red and gold. You can fly right into the gas, past rocks and old wrecks.
 - **And they bite.** A black hole pulls you in, throws lightning at you, and tears your ship apart if you stay too long.
 - **A tractor beam for every race.** Starfleet, Klingon, Romulan, Gorn, Tholian and Sha'kurian beams all look and sound different.
-- **Real tractor emitters** on the Lexington, the Senator, the Gladius and the Preax. The beam comes out of them now.
+- **Real tractor emitters** on seven ships, from the Lexington to the Preax. The beam comes out of them now.
+- **New tractor beam clips:** the Lexington and the Okinawa each hold a Klingon ship, and you can see the original beam next to mine.
 - **The Lexington's QCB**, her special weapon, has a new look and new sounds.
 - **Two more stations:** a Klingon outpost and a Starfleet monitoring station, both from the first campaign mission.
 - **Real lamps** on the Okinawa, the Lexington and others, where small loose lights used to float.
