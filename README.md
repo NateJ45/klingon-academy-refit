@@ -35,7 +35,7 @@ In the before and after pictures, the original game is on top and mine is below.
 
 ### The ships
 
-I started with the Okinawa, my favorite ship in the game. Eleven ships have new models so far, if you count all four Clydesdales.
+I started with the Okinawa, my favorite ship in the game. Twelve ships have new models so far, if you count all four Clydesdales.
 
 <table>
   <tr valign="top">
@@ -54,6 +54,32 @@ I started with the Okinawa, my favorite ship in the game. Eleven ships have new 
     <td><img src="pictures/gladius.jpg" alt="Romulan frigate Gladius, before and after"><br><b>Gladius.</b> The Preax's bigger sister, with new hull plating and rows of lit windows. She fires the new plasma torpedoes.</td>
     <td><img src="pictures/clydesdales.jpg" alt="The four Clydesdale freighters and tankers, before and after"><br><b>The Clydesdales.</b> Starfleet's freighters and tankers, in two sizes. Shoot a hole in one and you see rooms and girders inside.</td>
   </tr>
+  <tr valign="top">
+    <td><img src="pictures/senator.jpg" alt="Romulan command cruiser Senator, before and after"><br><b>Senator.</b> She's a Romulan command cruiser, four times as long as the Preax. One of you asked for her on Reddit, so here she is.</td>
+    <td><img src="pictures/senator-below.jpg" alt="The Senator from below, before and after"><br><b>The Senator from below.</b> Orange wings, green lights, and small lamps that shine on her hull.</td>
+  </tr>
+</table>
+
+#### The Senator up close
+
+<table>
+  <tr valign="top">
+    <td width="50%"><img src="pictures/senator-sun.jpg" alt="The Senator from behind, in front of a golden sun"><br>From behind, on her way to a golden sun.</td>
+    <td width="50%"><img src="pictures/senator-neck.jpg" alt="The neck and the lit windows of the Senator"><br>Along her neck, where somebody is still up.</td>
+  </tr>
+</table>
+
+#### The Okinawa up close
+
+<table>
+  <tr valign="top">
+    <td width="50%"><img src="pictures/okinawa-blue-star.jpg" alt="The U.S.S. Okinawa in front of a blue star"><br>In front of a blue star, with her thrusters firing.</td>
+    <td width="50%"><img src="pictures/okinawa-qonos.jpg" alt="The U.S.S. Okinawa passing Qo'noS"><br>Passing Qo'noS on the day side.</td>
+  </tr>
+  <tr valign="top">
+    <td><img src="pictures/okinawa-duel.jpg" alt="The U.S.S. Okinawa and a K't'inga firing at each other"><br>Trading shots with a K't'inga.</td>
+    <td><img src="pictures/okinawa-name.jpg" alt="The name and number of the U.S.S. Okinawa"><br>Her name and number, lit by her own lamps.</td>
+  </tr>
 </table>
 
 #### The Lexington up close
@@ -69,14 +95,29 @@ I started with the Okinawa, my favorite ship in the game. Eleven ships have new 
   </tr>
 </table>
 
+<details>
+<summary><b>Small details:</b> the blinking lights</summary>
+<br>
+<p align="center"><img src="pictures/lamps.jpg" width="70%" alt="Blinking lights on the Lexington, the Okinawa and the Klingon outpost, before and after"></p>
+
+They used to be small loose shapes floating over the hull. Now they're real lamps, on the Lexington, the Okinawa, the Grissom, the Clydesdales, Regula I and the Klingon outpost.
+</details>
+
 ### The stations
 
-Regula I is the first station with a new model. The little workbees that fly around her are new, too.
+Regula I was the first station with a new model, and now there are three. The two new ones are from the first campaign mission. The little craft that fly around Regula I and the outpost are new, too.
 
 <table>
   <tr valign="top">
     <td width="50%"><img src="pictures/regula.jpg" alt="Regula I science station, before and after"><br><b>Regula I.</b> The science station from <i>The Wrath of Khan</i>, with a round hull, hundreds of lit windows and glass domes.</td>
     <td width="50%"><img src="pictures/regula-up-close.jpg" alt="The hangars of Regula I, and the station with damage"><br><b>Up close.</b> There are shuttles in one hangar and workbees in the other. I broke a few parts of her on purpose here, so you can see the rooms inside.</td>
+  </tr>
+  <tr valign="top">
+    <td><img src="pictures/outpost.jpg" alt="Klingon outpost Sentry 23, before and after"><br><b>Klingon outpost.</b> The first mission starts right here. It has three hangars and its own little work craft.</td>
+    <td><img src="pictures/monitoring-station.jpg" alt="Starfleet monitoring station NZ-027, before and after"><br><b>Monitoring station.</b> A Starfleet listening post, built into an asteroid. It's your target in the same mission.</td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="pictures/monitoring-station-hangar.jpg" width="100%" alt="The hangar of the monitoring station with shuttles and workbees"><br><b>Hangar 1.</b> In the original this was a flat picture on the wall. Now it's a real room, with shuttles and workbees inside.</td>
   </tr>
 </table>
 
@@ -123,6 +164,17 @@ The Romulans fire these in three sizes: gold is light, violet is medium and gree
   </tr>
 </table>
 
+### Tractor beams
+
+In the original, all six races shared the same beam. Now every race pulls in its own way, with its own sound.
+
+<table>
+  <tr valign="top">
+    <td width="50%"><img src="pictures/tractor-beams.webp" alt="The tractor beams of all six races"><br><b>Six races, six beams.</b> Starfleet, Klingon, Romulan, Gorn, Tholian and Sha'kurian. The Gorn beam wraps around you like a snake!</td>
+    <td width="50%"><img src="pictures/tractor-grip.webp" alt="Tractor beams holding the U.S.S. Grissom, up close"><br><b>The grip.</b> Up close you can see how each beam grabs the hull. The poor Grissom had to try them all.</td>
+  </tr>
+</table>
+
 ### Shield hits and scorch marks
 
 Every kind of weapon hits the shields in its own way. Phasers sizzle, disruptor bolts crack them like glass, and torpedo fire spreads out flat. Once the shields are gone, every weapon leaves its mark on the hull, and those marks stay for the whole mission.
@@ -157,19 +209,41 @@ Every kind of weapon hits the shields in its own way. Phasers sizzle, disruptor 
 <p align="center"><img src="pictures/seven-suns.jpg" width="70%" alt="The seven kinds of suns, with small pictures of the originals"></p>
 </details>
 
+### Black holes
+
+<p align="center"><img src="pictures/lexington-black-hole.jpg" width="100%" alt="The U.S.S. Lexington in front of the blue black hole"></p>
+
+There are three in the game: a blue one, a red one and a golden one. The red one is already in the sky in the first campaign mission.
+
+<table>
+  <tr valign="top">
+    <td width="50%"><img src="pictures/black-holes.jpg" alt="The red, blue and golden black holes, before and after"><br><b>The black holes.</b> They used to be flat painted disks. Now light bends around them, the gas swirls, and jets shoot out of both ends.</td>
+    <td width="50%"><img src="pictures/black-hole-inside.webp" alt="The Okinawa flying into the blue black hole's gas, then inside the red one"><br><b>Fly right in.</b> The disk is made of layers of gas now, and you can fly between them. The way in is sped up here.<br><br><img src="pictures/black-hole-rocks.webp" alt="A huge rock, a torn piece of hull and a crystal passing the Okinawa"><br><b>Rocks and wrecks.</b> They circle the hole together with the gas. In the game they race past you, so here the camera keeps up with them.</td>
+  </tr>
+</table>
+
 ### Space hazards
 
-The original was quite sparse when it came to dangers in space, so I'm adding some. For now you'll find these in Quick Battle and in missions of their own.
+The original was quite sparse when it came to dangers in space, so I'm adding some. For now you'll find these in Quick Battle and in missions of their own, and I'm still testing them. If it gets too rough, you can turn each one down in the options.
 
 <table>
   <tr>
-    <td><img src="pictures/pulsar.webp" alt="A pulsar's beam rolling over the Okinawa's shields"><br><b>The pulsar.</b> Its two beams sweep around like a lighthouse, one turn every five seconds, and you have to fly between them. It's the newest one, and I'm still testing it.</td>
+    <td><img src="pictures/black-hole-danger.webp" alt="Lightning and the pull of a black hole hitting the Okinawa"><br><b>Too close to a black hole.</b> Your sensors can barely see through the gas, and lightning can knock out your systems once your shields are down. Then the hole starts to pull. Go too deep, and full impulse won't get you out anymore. Warp out!</td>
+  </tr>
+  <tr>
+    <td><img src="pictures/black-hole-damage.webp" width="100%" alt="The Okinawa coming apart near a black hole"><br><b>Coming apart.</b> If you stay, the shields give out, the hull plating tears off, and whole pieces of the ship break away and fall into the hole.</td>
+  </tr>
+  <tr>
+    <td><img src="pictures/pulsar.webp" alt="A pulsar's beam rolling over the Okinawa's shields"><br><b>The pulsar.</b> Its two beams sweep around like a lighthouse, one turn every five seconds, and you have to fly between them.</td>
   </tr>
   <tr>
     <td><img src="pictures/sensors-out.webp" alt="The sensor scope full of static after a pulsar's beam hits the Okinawa"><br><b>No signal.</b> Get caught without shields, and each pass knocks out one of your systems for a few seconds. Here it's the sensors: the scope turns to static, and you lose your target.</td>
   </tr>
   <tr>
     <td><img src="pictures/solar-flare.webp" alt="A solar flare reaching the ship"><br><b>Solar flares.</b> Your science officer spots one building, and then you've got a few seconds to get out of its way. If you don't, it slams into your shields, like it does to the K't'inga here. Enemy captains try to dodge it, too.</td>
+  </tr>
+  <tr>
+    <td><img src="pictures/inside-a-flare.webp" width="100%" alt="The Lexington and a K't'inga inside a solar flare"><br><b>Inside a flare.</b> You can even fly through one. The fire tears at your shields, and without shields the bare hull burns.</td>
   </tr>
 </table>
 
@@ -206,7 +280,7 @@ The first things you see, and then something you can play with. The save page an
     <td width="50%"><img src="pictures/simulator.jpg" alt="The simulator, before and after"><br><b>Simulator.</b> Pick a ship from any race and turn her around with the mouse. Put up to eight ships on each side, choose your battlefield, and fight.</td>
   </tr>
   <tr valign="top">
-    <td><img src="pictures/loading-screen.jpg" alt="The loading screen, before and after"><br><b>Loading screen.</b> It shows the battlefield you picked, with your ship and the enemy's in front of it.</td>
+    <td><img src="pictures/loading-screen.jpg" alt="The loading screen, before and after"><br><b>Loading screen.</b> It shows the battlefield you picked, with your ship and the enemy's in front of it. The newest pictures are real shots from the game.</td>
     <td><img src="pictures/pause-and-options.jpg" alt="The new pause menu and options"><br><b>Pause menu and options.</b> Every setting tells you what it does. If you like the original torpedoes or shields better, you can switch back to them here.</td>
   </tr>
 </table>
@@ -215,11 +289,12 @@ The first things you see, and then something you can play with. The save page an
 
 It's still very much a work in progress, but everything on this list is already in the game on my PC.
 
-- **Eleven rebuilt ships:** the Okinawa, the Lexington, the Grissom, the K't'inga, the Bird of Prey, the Preax, the Gladius and the four Clydesdales. The rest of the fleet still has its original look for now.
-- **The first rebuilt station:** Regula I, with her own shuttles and workbees.
+- **Twelve rebuilt ships:** the Okinawa, the Lexington, the Grissom, the K't'inga, the Bird of Prey, the Preax, the Gladius, the Senator and the four Clydesdales. The rest of the fleet still has its original look for now.
+- **Three rebuilt stations:** Regula I, a Klingon outpost and a Starfleet monitoring station.
 - **New weapon effects:** phasers, photon torpedoes, plasma torpedoes and disruptors, each with its own shield hits and scorch marks.
+- **New tractor beams**, a different one for each race.
 - **New shields, explosions, warp jumps and cloaking.**
-- **A livelier galaxy:** a new star sky, a green Qo'noS with real weather, new suns, and space hazards that can catch you if you're too slow.
+- **A livelier galaxy:** a new star sky, a green Qo'noS with real weather, new suns, new black holes, and space hazards that can catch you if you're too slow.
 - **New menus:** the main menu, the simulator, the loading screen, the pause menu, the options, the save page and the debriefing.
 - **New displays** for all six races, with order menus you can actually read and their own alert looks and sounds.
 - **Captains who talk back:** Romulan and Federation captains now speak up in the middle of a fight.
@@ -230,9 +305,8 @@ It's still very much a work in progress, but everything on this list is already 
 This is my to-do list, not a promise. The order can change, and I don't have dates yet.
 
 **Working on it now**
-- The Senator, a Romulan command cruiser. One of you asked for her on Reddit!
-- The first campaign mission
-- New black holes
+- The rest of the first campaign mission: a Klingon jamming cruiser, sensor probes and mines
+- A new look for the Lexington's special weapon
 - A cleaned-up intro video
 
 **After that**
@@ -247,6 +321,20 @@ This is my to-do list, not a promise. The order can change, and I don't have dat
 - More ships!
 
 ## News
+
+### December 28, 2026
+
+- **The Senator is in the game.** She's a Romulan command cruiser, and one of you asked for her on Reddit.
+- **New black holes:** blue, red and gold. You can fly right into the gas, past rocks and old wrecks.
+- **And they bite.** A black hole pulls you in, throws lightning at you, and tears your ship apart if you stay too long.
+- **A tractor beam for every race.** Starfleet, Klingon, Romulan, Gorn, Tholian and Sha'kurian beams all look and sound different.
+- **Two more stations:** a Klingon outpost and a Starfleet monitoring station, both from the first campaign mission.
+- **Real lamps** on the Okinawa, the Lexington and others, where small loose lights used to float.
+- **Small fixes:** more detail on the Gladius, four missing floodlights back on the Preax, and better engine mounts on the Lexington.
+- **New disruptor sounds** for the Klingons and the Romulans.
+- **New loading screens**, made from real shots of the game.
+
+This is fresh out of the drydock, so I'm still testing it, the black holes most of all.
 
 ### December 27, 2026
 
