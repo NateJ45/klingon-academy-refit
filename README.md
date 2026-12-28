@@ -29,6 +29,36 @@ The Okinawa and the little science ship Grissom are on a quiet cruise when the K
 
 **[▶ Watch it on Reddit](https://www.reddit.com/r/StarTrekStarships/comments/1yu3a2o/)**. *ENGAGE!*
 
+## Stardate unknown
+
+**Six seconds of s̙̜̿e͙̙n̝s̬̊o̙͖ͅr͙ d͙̻̙a͕t̼̤a̰͕̦. No matches on file.**
+
+<p align="center"><img src="pictures/stardate-unknown.webp" width="100%" alt="Six seconds of sensor data"></p>
+
+<details>
+<summary><b>&gt;!██████████████!&lt;</b></summary>
+<br>
+
+&gt;!STARFLEET INTELLIGENCE // OMEGA-BLACK // LEVEL 10 EYES ONLY!&lt;
+
+&gt;!Intercepted transmission. Suspected transmitter: ROMULAN.!&lt;
+
+&gt;!They were not sending it to us. They were calling for help.!&lt;
+
+</details>
+
+```
+STARDATE: U̹N͖K͍N͙͈͑O̦͗W͖N̲͇̈́
+CONTACT: 1
+DURATION: 6 SEC
+HULL: █̟▓̲▒̼̘░̲̳ n̜̝o̜̙ m̯̺a͈ṭc̙̪h̬ ░͍̝▒̻͕▓ͅ█̳̺
+REGISTRY: n̝̦0̫̖ m̭̯͋4̼͔t̠͎̣͌c̻̻̻̞̎͂ḧ̩
+LIFE SIGNS: 1... 0... 1... ?
+SIGNAL D̳̹̝̫̞̫͉̩͌̇Ẹ̣̖͉̳̝̟̺̆Ğ̲̝̓ͅR̝̥̥̠̗̤͙̈͂A̳̤͕͕̠̗̖̞̿D̪̗̭̪̿̊Ḯ͙̱̭͔N̳̿G͎̠͔̤͓͎̗͋
+ȋ̤̦̤͉̣̟͕̙̱͓͓͕͉͌̍t̙̬̩̮̘̞͎͇͕ s̜͇̱̣͎͚͎̩̮͇͎͔͉ä͕̩͇̠̼́w͇̱̜̬̜̪ͅ u̹̤̭̠͈̫̞̻͍̥̫̥̅̿s̩̳̱̝̹̗̲̈́̈͑
+▓▒░ END OF FILE ░▒▓
+```
+
 ## Before and after
 
 In the before and after pictures, the original game is on top and mine is below. They all come from the running game. In some of the newer ones only the ship or the sky is different, and then the picture says so. Click one to see it bigger.
@@ -330,6 +360,7 @@ This is my to-do list, not a promise. The order can change, and I don't have dat
 
 ### December 28, 2026
 
+- **[Stardate unknown.](#stardate-unknown)** Six seconds of sensor data. No matches on file.
 - **The Senator is in the game.** She's a Romulan command cruiser, and one of you asked for her on Reddit.
 - **New black holes:** blue, red and gold. You can fly right into the gas, past rocks and old wrecks.
 - **And they bite.** A black hole pulls you in, throws lightning at you, and tears your ship apart if you stay too long.
