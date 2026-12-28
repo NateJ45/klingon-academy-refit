@@ -173,6 +173,13 @@ In the original, all six races shared the same beam. Now every race pulls in its
     <td width="50%"><img src="pictures/tractor-beams.webp" alt="The tractor beams of all six races"><br><b>Six races, six beams.</b> Starfleet, Klingon, Romulan, Gorn, Tholian and Sha'kurian. The Gorn beam wraps around you like a snake!</td>
     <td width="50%"><img src="pictures/tractor-grip.webp" alt="Tractor beams holding the U.S.S. Grissom, up close"><br><b>The grip.</b> Up close you can see how each beam grabs the hull. The poor Grissom had to try them all.</td>
   </tr>
+  <tr valign="top">
+    <td><img src="pictures/emitter-lexington.webp" alt="The tractor emitter under the Lexington's keel, charging and firing"><br><b>Real emitters.</b> The original beam started somewhere in the middle of the ship. Now it comes out of a small emitter on the hull, and you can watch it charge. That part is sped up here.</td>
+    <td><img src="pictures/emitter-senator.jpg" alt="The tractor emitter under the bow of the Senator"><br><b>The Senator's emitter.</b> The Lexington, the Gladius and the Preax have theirs, too. The other ships will get them one by one.</td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="pictures/qcb.webp" width="100%" alt="The Lexington fires her QCB at a K't'inga"><br><b>The Lexington's QCB.</b> Her special weapon rides on a tractor beam: it grabs the target, then sends five pulses of plasma down the beam and all over the shields. In the original it was a plain green tube.</td>
+  </tr>
 </table>
 
 ### Shield hits and scorch marks
@@ -292,7 +299,7 @@ It's still very much a work in progress, but everything on this list is already 
 - **Twelve rebuilt ships:** the Okinawa, the Lexington, the Grissom, the K't'inga, the Bird of Prey, the Preax, the Gladius, the Senator and the four Clydesdales. The rest of the fleet still has its original look for now.
 - **Three rebuilt stations:** Regula I, a Klingon outpost and a Starfleet monitoring station.
 - **New weapon effects:** phasers, photon torpedoes, plasma torpedoes and disruptors, each with its own shield hits and scorch marks.
-- **New tractor beams**, a different one for each race.
+- **New tractor beams**, a different one for each race, and a new look for the Lexington's special weapon, the QCB.
 - **New shields, explosions, warp jumps and cloaking.**
 - **A livelier galaxy:** a new star sky, a green Qo'noS with real weather, new suns, new black holes, and space hazards that can catch you if you're too slow.
 - **New menus:** the main menu, the simulator, the loading screen, the pause menu, the options, the save page and the debriefing.
@@ -306,7 +313,6 @@ This is my to-do list, not a promise. The order can change, and I don't have dat
 
 **Working on it now**
 - The rest of the first campaign mission: a Klingon jamming cruiser, sensor probes and mines
-- A new look for the Lexington's special weapon
 - A cleaned-up intro video
 
 **After that**
@@ -328,6 +334,8 @@ This is my to-do list, not a promise. The order can change, and I don't have dat
 - **New black holes:** blue, red and gold. You can fly right into the gas, past rocks and old wrecks.
 - **And they bite.** A black hole pulls you in, throws lightning at you, and tears your ship apart if you stay too long.
 - **A tractor beam for every race.** Starfleet, Klingon, Romulan, Gorn, Tholian and Sha'kurian beams all look and sound different.
+- **Real tractor emitters** on the Lexington, the Senator, the Gladius and the Preax. The beam comes out of them now.
+- **The Lexington's QCB**, her special weapon, has a new look and new sounds.
 - **Two more stations:** a Klingon outpost and a Starfleet monitoring station, both from the first campaign mission.
 - **Real lamps** on the Okinawa, the Lexington and others, where small loose lights used to float.
 - **Small fixes:** more detail on the Gladius, four missing floodlights back on the Preax, and better engine mounts on the Lexington.
