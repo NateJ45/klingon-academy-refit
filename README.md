@@ -344,6 +344,7 @@ This is my to-do list, not a promise. The order can change, and I don't have dat
 **Working on it now**
 - The rest of the first campaign mission: a Klingon jamming cruiser, sensor probes and mines
 - A cleaned-up intro video
+- [Finer hulls](#sneak-peek-a-test-past-the-polygon-limit), far past the old polygon limit
 
 **After that**
 - **A playable demo**
@@ -355,6 +356,30 @@ This is my to-do list, not a promise. The order can change, and I don't have dat
 - More space hazards
 - New gas giants, rings and nebulae
 - More ships!
+
+### Sneak peek: a test past the polygon limit
+
+The original engine gives up at 2,048 panels for one ship. An early version of my new Okinawa had 2,084, and the game just crashed! So I raised the limit to 16,384. The Senator uses nearly all of it, counting the torn decks you only see when she's damaged. But up close, her round feathers still show corners.
+
+So I'm trying something new. The mod takes her outer hull away from the old engine and draws a much finer one itself. The original Senator was made of 579 triangles, and mine has about 20,000 today. The test has **more than 160,000**, with sharper paint and real bars in her engine grilles.
+
+<table>
+<tr>
+<td width="50%"><img src="pictures/finer-senator.jpg" width="100%" alt="The Senator up close: the original, today, and the finer test hull"></td>
+<td width="50%"><img src="pictures/finer-senator-lines.jpg" width="100%" alt="The same three views as lines"></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%"><img src="pictures/finer-senator-whole.jpg" width="100%" alt="The whole Senator with the finer test hull"></td>
+<td width="50%"><img src="pictures/finer-senator-warp.jpg" width="100%" alt="Her engine grilles light up just before a jump to warp, in the test"></td>
+</tr>
+</table>
+
+The game still does all the rest: flying, weapons, hits, damage and cloaking.
+
+**This is only a test, and it isn't in the game yet.** So far it only runs in a test copy, and it still has to prove itself on a real graphics card and in a big battle. The Senator is also the only ship I've tried. Every other ship needs a finer hull of her own.
 
 ## News
 
@@ -372,6 +397,7 @@ This is my to-do list, not a promise. The order can change, and I don't have dat
 - **Small fixes:** more detail on the Gladius, four missing floodlights back on the Preax, and better engine mounts on the Lexington.
 - **New disruptor sounds** for the Klingons and the Romulans.
 - **New loading screens**, made from real shots of the game.
+- **Sneak peek:** a much finer Senator hull, [past the polygon limit](#sneak-peek-a-test-past-the-polygon-limit). It's a test for now.
 
 This is fresh out of the drydock, so I'm still testing it, the black holes most of all.
 
