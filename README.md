@@ -101,6 +101,10 @@ I started with the Okinawa, my favorite ship in the game. Thirteen ships have ne
     <td width="50%"><img src="pictures/senator-sun.jpg" alt="The Senator from behind, in front of a golden sun"><br>From behind, on her way to a golden sun.</td>
     <td width="50%"><img src="pictures/senator-neck.jpg" alt="The neck and the lit windows of the Senator"><br>Along her neck, where somebody is still up.</td>
   </tr>
+  <tr valign="top">
+    <td><img src="pictures/senator-cloak.webp" alt="The Senator decloaks behind a K't'inga"><br>She decloaks behind a K't'inga.</td>
+    <td><img src="pictures/senator-plasma.webp" alt="The Senator fires a plasma torpedo at the K't'inga"><br>And then she says hello. The launch is in slow motion.</td>
+  </tr>
 </table>
 
 #### The Okinawa up close
@@ -178,6 +182,29 @@ Last time this was only a test with one ship. Now it's in the game, and **six sh
 </table>
 
 If you like the simpler hulls better, you can switch the finer ones off in the options.
+
+### The Grissom's rematch
+
+In *Star Trek III*, one shot from a Bird of Prey was enough to finish the Grissom. I thought she deserved a rematch.
+
+<table>
+  <tr valign="top">
+    <td width="50%"><img src="pictures/grissom-turn.webp" alt="The Grissom turns: the original model from 2000, then mine"><br><b>Then and now.</b> The original model from 2000 has 1,399 triangles. Mine has 175,149.</td>
+    <td width="50%"><img src="pictures/grissom-pass.webp" alt="A slow pass over the Grissom's saucer and engineering deck"><br><b>A closer look.</b> Over her name, the dome and the engineering deck.</td>
+  </tr>
+  <tr valign="top">
+    <td><img src="pictures/grissom-ambush.webp" alt="A Bird of Prey decloaks behind the Grissom and fires on her shields"><br><b>Company!</b> A Bird of Prey decloaks right behind her and opens fire. But this time, her shields hold.</td>
+    <td><img src="pictures/grissom-fights-back.webp" alt="The Grissom fires phasers and a photon torpedo at the Bird of Prey"><br><b>She fires back.</b> First her phasers, then a photon torpedo.</td>
+  </tr>
+  <tr valign="top">
+    <td><img src="pictures/grissom-tractor.webp" alt="The Grissom's tractor emitter charges, and the beam grabs the wrecked Bird of Prey"><br><b>Got you.</b> Her tractor emitter powers up and grabs what's left of the Bird of Prey.</td>
+    <td><img src="pictures/grissom-warp.webp" alt="The Grissom's warp grilles light up, and she jumps to warp"><br><b>And off she goes.</b> Her warp grilles light up, and she's gone.</td>
+  </tr>
+</table>
+
+Yes, the little science ship wins this one.
+
+I staged the fight, but everything you see was recorded in the running game, on its original engine. The phaser shots and the launch of the torpedo are slowed down, and the tractor emitter charges at double speed.
 
 ### The stations
 
@@ -260,7 +287,7 @@ It's all filmed in the game, but I staged the flying for the camera. The clips r
   </tr>
   <tr valign="top">
     <td><img src="pictures/tractor-then-now.webp" alt="The original tractor beam and the new one, one after the other"><br><b>Then and now.</b> The beam from 2000, then mine.</td>
-    <td><img src="pictures/emitter-senator.jpg" alt="The tractor emitter under the bow of the Senator"><br><b>The Senator's emitter.</b> Seven ships have theirs so far: the Lexington, the Okinawa, the K't'inga, the B'rel, the Senator, the Gladius and the Preax. The others will get them one by one.</td>
+    <td><img src="pictures/emitter-senator.jpg" alt="The tractor emitter under the bow of the Senator"><br><b>The Senator's emitter.</b> Eight ships have theirs so far: the Lexington, the Okinawa, the Grissom, the K't'inga, the B'rel, the Senator, the Gladius and the Preax. The others will get them one by one.</td>
   </tr>
   <tr>
     <td colspan="2"><img src="pictures/tractor-flow.webp" width="100%" alt="A K't'inga holds the Grissom with a tractor beam that flows without a break"><br><b>The Klingon beam keeps flowing.</b> It used to pull, pause and pull again. One of you on Reddit wanted it to flow all the time, and you were right! If you like the old pulls better, they're still in the options.</td>
@@ -429,6 +456,8 @@ This is my to-do list, not a promise. The order can change, and I don't have dat
 
 ### December 29, 2026
 
+- **[The Grissom's rematch.](#the-grissoms-rematch)** A Bird of Prey against the little science ship, in six clips.
+- **[Two new clips of the Senator:](#the-senator-up-close)** she decloaks behind a K't'inga and fires a plasma torpedo.
 - **[Finer hulls](#finer-hulls) are in the game!** Yesterday it was a test with one ship. Now the Senator, the Gladius, the K't'inga, the Lexington, the Okinawa and the Grissom all have one.
 - **The Okinawa has a shuttle bay**, and the Grissom and the Lexington have real shuttle doors.
 - **Every light has a lamp** on those six ships. Shoot the lamp off, and its light goes out.
