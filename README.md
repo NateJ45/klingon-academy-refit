@@ -65,11 +65,11 @@ In the before and after pictures, the original game is on top and mine is below.
 
 ### The ships
 
-I started with the Okinawa, my favorite ship in the game. Twelve ships have new models so far, if you count all four Clydesdales.
+I started with the Okinawa, my favorite ship in the game. Thirteen ships have new models so far, if you count all four Clydesdales. Six of them also have a [finer hull](#finer-hulls) now.
 
 <table>
   <tr valign="top">
-    <td width="50%"><img src="pictures/okinawa.jpg" alt="U.S.S. Okinawa, before and after"><br><b>U.S.S. Okinawa.</b> Her windows, hatches and phaser mounts are real parts of the ship now, not just painted on.</td>
+    <td width="50%"><img src="pictures/okinawa.jpg" alt="U.S.S. Okinawa, before and after"><br><b>U.S.S. Okinawa.</b> Her windows, hatches and phaser mounts are real parts of the ship now, not just painted on. She even has a shuttle bay.</td>
     <td width="50%"><img src="pictures/lexington.jpg" alt="U.S.S. Lexington, before and after"><br><b>U.S.S. Lexington.</b> Her class has only ever appeared in this game, so I kept its shape and added the detail it never had.</td>
   </tr>
   <tr valign="top">
@@ -77,7 +77,7 @@ I started with the Okinawa, my favorite ship in the game. Twelve ships have new 
     <td><img src="pictures/bird-of-prey.jpg" alt="B'rel Bird of Prey, before and after"><br><b>B'rel Bird of Prey.</b> The feathers on her wings were a blurry picture. Now they're layered plates.</td>
   </tr>
   <tr valign="top">
-    <td><img src="pictures/grissom.jpg" alt="U.S.S. Grissom, before and after"><br><b>U.S.S. Grissom.</b> The little science ship from <i>Star Trek III</i>, with rounder hulls and sharper windows.</td>
+    <td><img src="pictures/grissom.jpg" alt="U.S.S. Grissom, before and after"><br><b>U.S.S. Grissom.</b> The little science ship from <i>Star Trek III</i>, with rounder hulls, sharper windows and real shuttle doors.</td>
     <td><img src="pictures/preax.jpg" alt="Romulan escort Preax, before and after"><br><b>Preax.</b> A small Romulan escort, and the first Romulan ship to get a new model.</td>
   </tr>
   <tr valign="top">
@@ -87,6 +87,10 @@ I started with the Okinawa, my favorite ship in the game. Twelve ships have new 
   <tr valign="top">
     <td><img src="pictures/senator.jpg" alt="Romulan command cruiser Senator, before and after"><br><b>Senator.</b> She's a Romulan command cruiser, four times as long as the Preax. One of you asked for her on Reddit, so here she is.</td>
     <td><img src="pictures/senator-below.jpg" alt="The Senator from below, before and after"><br><b>The Senator from below.</b> Orange wings, green lights, and small lamps that shine on her hull.</td>
+  </tr>
+  <tr valign="top">
+    <td><img src="pictures/jamming-cruiser.jpg" alt="Klingon jamming cruiser, before and after"><br><b>Klingon jamming cruiser.</b> The IKS huy'e'ghong is on your side in the first campaign mission. All those antennas are there to blind the enemy's sensors.</td>
+    <td><img src="pictures/probe-and-mine.jpg" alt="Starfleet sensor probe and mine, before and after"><br><b>Sensor probe and mine.</b> Not ships, but you'll meet dozens of them in the same mission. So they got new models, too.</td>
   </tr>
 </table>
 
@@ -117,7 +121,7 @@ I started with the Okinawa, my favorite ship in the game. Twelve ships have new 
 <table>
   <tr valign="top">
     <td width="50%"><img src="pictures/lexington-front.jpg" alt="The U.S.S. Lexington from the front"><br>From the front, with her name and number lit up.</td>
-    <td width="50%"><img src="pictures/lexington-behind.jpg" alt="The U.S.S. Lexington from behind"><br>From behind, with the impulse engines and both nacelles.</td>
+    <td width="50%"><img src="pictures/lexington-behind.jpg" alt="The U.S.S. Lexington from behind"><br>From behind, with the impulse engines, both nacelles and her shuttle bay doors.</td>
   </tr>
   <tr valign="top">
     <td><img src="pictures/lexington-below.jpg" alt="The U.S.S. Lexington from below"><br>From below in a turn, with the deflector and thrusters glowing.</td>
@@ -130,8 +134,50 @@ I started with the Okinawa, my favorite ship in the game. Twelve ships have new 
 <br>
 <p align="center"><img src="pictures/lamps.jpg" width="70%" alt="Blinking lights on the Lexington, the Okinawa and the Klingon outpost, before and after"></p>
 
-They used to be small loose shapes floating over the hull. Now they're real lamps, on the Lexington, the Okinawa, the Grissom, the Clydesdales, Regula I and the Klingon outpost.
+They used to be small loose shapes floating over the hull. Now they're real lamps, on the ships with a finer hull, the Clydesdales, Regula I and the Klingon outpost.
 </details>
+
+### Finer hulls
+
+The original engine gives up at 2,048 panels for one ship. An early version of my new Okinawa had 2,084, and the game just crashed! So I raised the limit to 16,384. But up close, round shapes still showed corners.
+
+So now the mod takes a ship's outer hull away from the old engine and draws a much finer one itself. The original Senator was made of 579 triangles, and my earlier model had about 20,000. Now she has **more than 160,000**, with sharper paint and real bars in her engine grilles.
+
+<table>
+  <tr valign="top">
+    <td width="50%"><img src="pictures/finer-senator.jpg" width="100%" alt="The Senator up close: the original, my earlier model, and the finer hull"></td>
+    <td width="50%"><img src="pictures/finer-senator-lines.jpg" width="100%" alt="The same three views as lines"></td>
+  </tr>
+  <tr valign="top">
+    <td><img src="pictures/finer-senator-whole.jpg" width="100%" alt="The whole Senator with her finer hull"></td>
+    <td><img src="pictures/finer-senator-warp.jpg" width="100%" alt="The Senator's engine grilles light up just before a jump to warp"></td>
+  </tr>
+</table>
+
+The old engine still does all the rest: flying, weapons, hits, damage and cloaking.
+
+Last time this was only a test with one ship. Now it's in the game, and **six ships have a finer hull:** the Senator, the Gladius, the K't'inga, the Lexington, the Okinawa and the Grissom. Each one has more than 150,000 triangles, with new hatches, vents and hull plates. In these pictures my earlier model is on top, and the finer hull is below.
+
+<table>
+  <tr valign="top">
+    <td width="50%"><img src="pictures/finer-okinawa.jpg" alt="The Okinawa from the front, my earlier model and the finer hull with a shuttle bay"><br><b>The Okinawa has a shuttle bay.</b> It's right under the saucer, with a lit frame and a control room above the doors.</td>
+    <td width="50%"><img src="pictures/finer-lexington.jpg" alt="The Lexington's engine deck, my earlier model and the finer hull"><br><b>The Lexington.</b> Pipes and hatches around the reactor, and real bars in front of the impulse engine.</td>
+  </tr>
+  <tr valign="top">
+    <td><img src="pictures/finer-ktinga.jpg" alt="The K't'inga's command section, my earlier model and the finer hull"><br><b>The K't'inga.</b> The domes are round now, and every window has clean edges.</td>
+    <td><img src="pictures/finer-gladius.jpg" alt="The Gladius's wing, my earlier model and the finer hull"><br><b>The Gladius.</b> The feathers on her wings run in smooth curves, with small hatches between them.</td>
+  </tr>
+  <tr valign="top">
+    <td><img src="pictures/finer-grissom.jpg" alt="The front of the Grissom's saucer, my earlier model and the finer hull"><br><b>The Grissom has real shuttle doors.</b> There's a wide one at the front and a small one on each side.</td>
+    <td><img src="pictures/finer-name.jpg" alt="The Lexington's name and number, my earlier model and the finer hull"><br><b>The Lexington's saucer.</b> The big number was always easy to read. Now you can make out every hatch around it, too.</td>
+  </tr>
+  <tr valign="top">
+    <td><img src="pictures/real-lamps.jpg" alt="Lights on the Senator's hull, before and after"><br><b>Every light has a lamp.</b> Some lights on the hulls used to come out of empty space. On these six ships there's a real lamp for each of them.</td>
+    <td><img src="pictures/lamp-off.jpg" alt="Two lamps under the bow of the Gladius, then one of them shot off"><br><b>And you can shoot them off.</b> Hit the part with the lamp on it, and its light goes out, too.</td>
+  </tr>
+</table>
+
+If you like the simpler hulls better, you can switch the finer ones off in the options.
 
 ### The stations
 
@@ -165,6 +211,9 @@ Regula I was the first station with a new model, and now there are three. The tw
   <tr valign="top">
     <td><img src="pictures/battle-damage.jpg" alt="Battle damage, before and after"><br><b>Battle damage.</b> Shoot a hole in a ship and you see decks, beams and glowing metal inside.</td>
     <td><img src="pictures/explosion.jpg" alt="Ship explosion, before and after"><br><b>Explosions.</b> A new fireball and shock ring, and the debris is made from pieces of the ship herself.</td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="pictures/explosion.webp" width="100%" alt="A photon torpedo shoots an engine off a K't'inga, then the whole ship explodes"><br><b>One torpedo, then the big one.</b> The K't'inga loses an engine and leaks plasma, and then the whole ship goes up. In a real fight she falls apart piece by piece first, so I skipped ahead a little here.</td>
   </tr>
 </table>
 
@@ -214,6 +263,9 @@ It's all filmed in the game, but I staged the flying for the camera. The clips r
     <td><img src="pictures/emitter-senator.jpg" alt="The tractor emitter under the bow of the Senator"><br><b>The Senator's emitter.</b> Seven ships have theirs so far: the Lexington, the Okinawa, the K't'inga, the B'rel, the Senator, the Gladius and the Preax. The others will get them one by one.</td>
   </tr>
   <tr>
+    <td colspan="2"><img src="pictures/tractor-flow.webp" width="100%" alt="A K't'inga holds the Grissom with a tractor beam that flows without a break"><br><b>The Klingon beam keeps flowing.</b> It used to pull, pause and pull again. One of you on Reddit wanted it to flow all the time, and you were right! If you like the old pulls better, they're still in the options.</td>
+  </tr>
+  <tr>
     <td colspan="2"><img src="pictures/qcb.webp" width="100%" alt="The Lexington fires her QCB at a K't'inga"><br><b>The Lexington's QCB.</b> Her special weapon rides on a tractor beam: it grabs the target, then sends five pulses of plasma down the beam and all over the shields. In the original it was a plain green tube.</td>
   </tr>
 </table>
@@ -251,6 +303,14 @@ Every kind of weapon hits the shields in its own way. Phasers sizzle, disruptor 
 <br>
 <p align="center"><img src="pictures/seven-suns.jpg" width="70%" alt="The seven kinds of suns, with small pictures of the originals"></p>
 </details>
+
+### Light from planets, suns and nebulae
+
+<p align="center"><img src="pictures/space-light.webp" width="100%" alt="Ships near a sun, a gas giant, Qo'noS and a nebula, with the original lighting and the new lighting"></p>
+
+In the original, the soft light around your ship was the same everywhere. Now it comes from what's around you: a gas giant warms up your hull, Qo'noS turns it green, and a nebula turns it blue. One of you on Reddit asked about the lighting, and that got me started. You can make it stronger or weaker in the options.
+
+My new ships are in both halves of this clip. Only the lighting changes.
 
 ### Black holes
 
@@ -332,12 +392,13 @@ The first things you see, and then something you can play with. The save page an
 
 It's still very much a work in progress, but everything on this list is already in the game on my PC.
 
-- **Twelve rebuilt ships:** the Okinawa, the Lexington, the Grissom, the K't'inga, the Bird of Prey, the Preax, the Gladius, the Senator and the four Clydesdales. The rest of the fleet still has its original look for now.
-- **Three rebuilt stations:** Regula I, a Klingon outpost and a Starfleet monitoring station.
+- **Thirteen rebuilt ships:** the Okinawa, the Lexington, the Grissom, the K't'inga, the Bird of Prey, a jamming cruiser, the Preax, the Gladius, the Senator and the four Clydesdales. The rest of the fleet still has its original look for now.
+- **[Finer hulls](#finer-hulls)** for six of them, far past the old polygon limit.
+- **Three rebuilt stations:** Regula I, a Klingon outpost and a Starfleet monitoring station, plus the sensor probes and mines around it.
 - **New weapon effects:** phasers, photon torpedoes, plasma torpedoes and disruptors, each with its own shield hits and scorch marks.
 - **New tractor beams**, a different one for each race, and a new look for the Lexington's special weapon, the QCB.
 - **New shields, explosions, warp jumps and cloaking.**
-- **A livelier galaxy:** a new star sky, a green Qo'noS with real weather, new suns, new black holes, and space hazards that can catch you if you're too slow.
+- **A livelier galaxy:** a new star sky, a green Qo'noS with real weather, new suns, new black holes, and space hazards that can catch you if you're too slow. Planets, suns and nebulae also shine on your ship now.
 - **New menus:** the main menu, the simulator, the loading screen, the pause menu, the options, the save page and the debriefing.
 - **New displays** for all six races, with order menus you can actually read and their own alert looks and sounds.
 - **Captains who talk back:** Romulan and Federation captains now speak up in the middle of a fight.
@@ -348,9 +409,10 @@ It's still very much a work in progress, but everything on this list is already 
 This is my to-do list, not a promise. The order can change, and I don't have dates yet.
 
 **Working on it now**
-- The rest of the first campaign mission: a Klingon jamming cruiser, sensor probes and mines
+- Testing the first campaign mission from start to finish. All of its ships and stations are new now.
 - A cleaned-up intro video
-- [Finer hulls](#sneak-peek-a-test-past-the-polygon-limit), far past the old polygon limit
+- Finer hulls for more ships, the Bird of Prey and the Preax first
+- Better looking holes in the finer hulls when a ship takes damage
 
 **After that**
 - **A playable demo**
@@ -363,31 +425,19 @@ This is my to-do list, not a promise. The order can change, and I don't have dat
 - New gas giants, rings and nebulae
 - More ships!
 
-### Sneak peek: a test past the polygon limit
-
-The original engine gives up at 2,048 panels for one ship. An early version of my new Okinawa had 2,084, and the game just crashed! So I raised the limit to 16,384. The Senator uses nearly all of it, counting the torn decks you only see when she's damaged. But up close, her round feathers still show corners.
-
-So I'm trying something new. The mod takes her outer hull away from the old engine and draws a much finer one itself. The original Senator was made of 579 triangles, and mine has about 20,000 today. The test has **more than 160,000**, with sharper paint and real bars in her engine grilles.
-
-<table>
-<tr>
-<td width="50%"><img src="pictures/finer-senator.jpg" width="100%" alt="The Senator up close: the original, today, and the finer test hull"></td>
-<td width="50%"><img src="pictures/finer-senator-lines.jpg" width="100%" alt="The same three views as lines"></td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="50%"><img src="pictures/finer-senator-whole.jpg" width="100%" alt="The whole Senator with the finer test hull"></td>
-<td width="50%"><img src="pictures/finer-senator-warp.jpg" width="100%" alt="Her engine grilles light up just before a jump to warp, in the test"></td>
-</tr>
-</table>
-
-The game still does all the rest: flying, weapons, hits, damage and cloaking.
-
-**This is only a test, and it isn't in the game yet.** So far it only runs in a test copy, and it still has to prove itself on a real graphics card and in a big battle. The Senator is also the only ship I've tried. Every other ship needs a finer hull of her own.
-
 ## News
+
+### December 29, 2026
+
+- **[Finer hulls](#finer-hulls) are in the game!** Yesterday it was a test with one ship. Now the Senator, the Gladius, the K't'inga, the Lexington, the Okinawa and the Grissom all have one.
+- **The Okinawa has a shuttle bay**, and the Grissom and the Lexington have real shuttle doors.
+- **Every light has a lamp** on those six ships. Shoot the lamp off, and its light goes out.
+- **[Light from planets, suns and nebulae](#light-from-planets-suns-and-nebulae)** shines on your ship now, in their own colors.
+- **The Klingon tractor beam keeps flowing.** That was an idea from Reddit. Thank you!
+- **The first campaign mission has all its new models:** the jamming cruiser, the sensor probes and the mines are in.
+- **Small fixes:** the first big explosion doesn't stutter anymore, dark debris no longer vanishes in front of the black sky, and torpedo marks show up whole on the big ships.
+
+It's a lot of new things at once, so I'm still testing all of this.
 
 ### December 28, 2026
 
@@ -404,7 +454,7 @@ The game still does all the rest: flying, weapons, hits, damage and cloaking.
 - **Small fixes:** more detail on the Gladius, four missing floodlights back on the Preax, and better engine mounts on the Lexington.
 - **New disruptor sounds** for the Klingons and the Romulans.
 - **New loading screens**, made from real shots of the game.
-- **Sneak peek:** a much finer Senator hull, [past the polygon limit](#sneak-peek-a-test-past-the-polygon-limit). It's a test for now.
+- **Sneak peek:** a much finer Senator hull, [past the polygon limit](#finer-hulls). It's a test for now.
 
 This is fresh out of the drydock, so I'm still testing it, the black holes most of all.
 
