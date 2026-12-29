@@ -187,6 +187,8 @@ If you like the simpler hulls better, you can switch the finer ones off in the o
 
 In *Star Trek III*, one shot from a Bird of Prey was enough to finish the Grissom. I thought she deserved a rematch.
 
+**[▶ Watch it with sound on Reddit](https://www.reddit.com/r/StarTrekStarships/s/GqmJPe6fxD)**
+
 <table>
   <tr valign="top">
     <td width="50%"><img src="pictures/grissom-turn.webp" alt="The Grissom turns: the original model from 2000, then mine"><br><b>Then and now.</b> The original model from 2000 has 1,399 triangles. Mine has 175,149.</td>
