@@ -7,7 +7,7 @@
 **A fan remaster of *Star Trek: Klingon Academy*, running in the original game engine from 2000.**
 
 <p align="center">
-  <a href="https://www.reddit.com/r/StarTrekStarships/comments/1yu3a2o/"><img src="pictures/film.jpg" width="100%" alt="The U.S.S. Okinawa and the U.S.S. Grissom in space. Click to watch the film The Okinawa's Last Stand."></a>
+  <img src="pictures/the-third-side.jpg" width="100%" alt="The Senator and the U.S.S. Lexington trade shots in front of a science station. The cover of the film The Third Side.">
 </p>
 
 Hey everyone, and welcome aboard! 🖖
@@ -17,17 +17,23 @@ I'm remastering **Klingon Academy**, with new ship models, weapons, shields, exp
 Somebody on Reddit asked if there's a repo to follow. Now there is!
 
 > [!NOTE]
-> **Can I play it yet?** Not yet. There's no download and no code here for now, just pictures, the film and news. A playable demo is planned, and I'll post it here when it's ready. The new main menu and simulator had to come first, and those are in the game now. You'll need **your own copy of the original game** to run it.
+> **Can I play it yet?** Not yet. There's no download and no code here for now, just pictures, two films and news. A playable demo is planned, and I'll post it here when it's ready. The new main menu and simulator had to come first, and those are in the game now. You'll need **your own copy of the original game** to run it.
 
-**On this page:** [The film](#the-film) · [Before and after](#before-and-after) · [What's in the game today](#whats-in-the-game-today) · [What's next](#whats-next) · [News](#news) · [How to follow](#how-to-follow)
+**On this page:** [The Third Side](#the-third-side) · [Before and after](#before-and-after) · [The Okinawa's Last Stand](#the-okinawas-last-stand) · [What's in the game today](#whats-in-the-game-today) · [What's next](#whats-next) · [News](#news) · [How to follow](#how-to-follow)
 
-## The film
+## The Third Side
 
-**The Okinawa's Last Stand** is a short film made inside the game itself, about two minutes long.
+**The Third Side** is my second film, about four and a half minutes long, and this time they talk.
 
-The Okinawa and the little science ship Grissom are on a quiet cruise when the Klingons spring an ambush. The Grissom loses an engine, so the Okinawa turns back alone to buy her time to escape. There's no dialogue, only sound effects, so turn the sound on.
+Something near the Romulan Neutral Zone keeps bending space. Starfleet thinks it's the Romulans. The Romulans think it's Starfleet. Then three Romulan ships decloak off a small science station, and the Lexington, the Okinawa and the Grissom have to talk fast.
 
-**[▶ Watch it on Reddit](https://www.reddit.com/r/StarTrekStarships/comments/1yu3a2o/)**. *ENGAGE!*
+<p align="center"><img src="pictures/third-side.webp" width="100%" alt="Short pieces of the battle at the science station: plasma torpedoes, shield hits and the Lexington's QCB"></p>
+
+This is just a silent taste of the battle. The film itself has voices and sound.
+
+It's filmed with the game's own engine. The ships, weapons, shields and tractor beams are the ones from the remaster. The planet and a few special scenes were made just for the film. Turn the sound on, and no spoilers, please!
+
+**The link to the whole film is coming soon.** *Red alert!*
 
 ## Stardate unknown
 
@@ -65,7 +71,9 @@ In the before and after pictures, the original game is on top and mine is below.
 
 ### The ships
 
-I started with the Okinawa, my favorite ship in the game. Thirteen ships have new models so far, if you count all four Clydesdales. Six of them also have a [finer hull](#finer-hulls) now.
+I started with the Okinawa, my favorite ship in the game. Seventeen ships have new models so far, if you count all four Clydesdales. Ten of them also have a [finer hull](#finer-hulls) now.
+
+The newest four are the Akula, the Excelsior, the original Constitution and the Tholian Ruby cruiser. The Akula has [a part of her own](#the-akula-then-and-now) below. Pictures of the other three are coming.
 
 <table>
   <tr valign="top">
@@ -105,7 +113,16 @@ I started with the Okinawa, my favorite ship in the game. Thirteen ships have ne
     <td><img src="pictures/senator-cloak.webp" alt="The Senator decloaks behind a K't'inga"><br>She decloaks behind a K't'inga.</td>
     <td><img src="pictures/senator-plasma.webp" alt="The Senator fires a plasma torpedo at the K't'inga"><br>And then she says hello. The launch is in slow motion.</td>
   </tr>
+  <tr>
+    <td colspan="2"><img src="pictures/senator-engines.webp" width="100%" alt="The Senator's warp nacelle and impulse engine: the original, mine, and the lines of the new model"><br><b>Her engines, then and now.</b> First a warp nacelle, then the impulse engine. You see the original from 2000, then mine, then the lines of the new model.</td>
+  </tr>
 </table>
+
+#### The Preax up close
+
+<p align="center"><img src="pictures/preax-showcase.webp" width="100%" alt="The Preax decloaks, then a slow pass over her feathers and her red belly"></p>
+
+She decloaks, shows off her feathers, and then her red belly.
 
 #### The Okinawa up close
 
@@ -160,7 +177,7 @@ So now the mod takes a ship's outer hull away from the old engine and draws a mu
 
 The old engine still does all the rest: flying, weapons, hits, damage and cloaking.
 
-Last time this was only a test with one ship. Now it's in the game, and **six ships have a finer hull:** the Senator, the Gladius, the K't'inga, the Lexington, the Okinawa and the Grissom. Each one has more than 150,000 triangles, with new hatches, vents and hull plates. In these pictures my earlier model is on top, and the finer hull is below.
+This started as a test with one ship. Now it's in the game, and **ten ships have a finer hull:** the Senator, the Gladius, the K't'inga, the Lexington, the Okinawa, the Grissom, and now the four newest ships, too. The first six have more than 150,000 triangles each, with new hatches, vents and hull plates. In these pictures my earlier model is on top, and the finer hull is below.
 
 <table>
   <tr valign="top">
@@ -176,12 +193,33 @@ Last time this was only a test with one ship. Now it's in the game, and **six sh
     <td><img src="pictures/finer-name.jpg" alt="The Lexington's name and number, my earlier model and the finer hull"><br><b>The Lexington's saucer.</b> The big number was always easy to read. Now you can make out every hatch around it, too.</td>
   </tr>
   <tr valign="top">
-    <td><img src="pictures/real-lamps.jpg" alt="Lights on the Senator's hull, before and after"><br><b>Every light has a lamp.</b> Some lights on the hulls used to come out of empty space. On these six ships there's a real lamp for each of them.</td>
+    <td><img src="pictures/real-lamps.jpg" alt="Lights on the Senator's hull, before and after"><br><b>Every light has a lamp.</b> Some lights on the hulls used to come out of empty space. On these first six ships there's a real lamp for each of them.</td>
     <td><img src="pictures/lamp-off.jpg" alt="Two lamps under the bow of the Gladius, then one of them shot off"><br><b>And you can shoot them off.</b> Hit the part with the lamp on it, and its light goes out, too.</td>
   </tr>
 </table>
 
 If you like the simpler hulls better, you can switch the finer ones off in the options.
+
+### The Akula, then and now
+
+The Akula never gets much love, so she got a full rebuild. Then I sent her straight into a scrap with a K't'inga.
+
+<table>
+  <tr valign="top">
+    <td width="50%"><img src="pictures/akula-turn.webp" alt="The Akula turns: the original model from 2000, then mine"><br><b>Then and now.</b> The original model from 2000 has 1,211 triangles. Mine has 82,270.</td>
+    <td width="50%"><img src="pictures/akula-pass.webp" alt="A slow pass over the Akula's saucer, then past her impulse engine and shuttle bay"><br><b>A closer look.</b> Over her name, then around to the impulse engine. She has shuttle bays now, too.</td>
+  </tr>
+  <tr valign="top">
+    <td><img src="pictures/akula-thrusters.webp" alt="The Akula in a hard turn with her thrusters firing"><br><b>A hard turn.</b> Her new thrusters fire on the saucer and on both nacelles.</td>
+    <td><img src="pictures/akula-fight.webp" alt="A K't'inga fires on the Akula's shields, and she fires back with phasers and a photon torpedo"><br><b>The K't'inga starts it.</b> The Akula answers with her aft phasers and a photon torpedo. Those phasers finally sit on the torpedo pod, instead of floating behind it.</td>
+  </tr>
+  <tr valign="top">
+    <td><img src="pictures/akula-damage.webp" alt="A torpedo tears the Akula's bow open, then the K't'inga explodes"><br><b>That one hurt.</b> A torpedo tears her bow open, but she still blows the K't'inga up.</td>
+    <td><img src="pictures/akula-warp.webp" alt="The Akula's warp grilles light up, and she jumps to warp"><br><b>Time to go.</b> Her warp grilles light up, and she jumps to warp.</td>
+  </tr>
+</table>
+
+I staged the fight, but everything was recorded in the actual game, still running on its original engine. The thrusters, the phasers and the torpedo launch are slowed down.
 
 ### The Grissom's rematch
 
@@ -198,6 +236,9 @@ In *Star Trek III*, one shot from a Bird of Prey was enough to finish the Grisso
     <td><img src="pictures/grissom-ambush.webp" alt="A Bird of Prey decloaks behind the Grissom and fires on her shields"><br><b>Company!</b> A Bird of Prey decloaks right behind her and opens fire. But this time, her shields hold.</td>
     <td><img src="pictures/grissom-fights-back.webp" alt="The Grissom fires phasers and a photon torpedo at the Bird of Prey"><br><b>She fires back.</b> First her phasers, then a photon torpedo.</td>
   </tr>
+  <tr>
+    <td colspan="2"><img src="pictures/grissom-damage.webp" width="100%" alt="A torpedo hits the Grissom, and plasma vents from a hole in her engineering deck"><br><b>She takes a hit, too.</b> Her engineering deck is torn open, and plasma vents into space. Holes in the finer hulls look a lot better now.</td>
+  </tr>
   <tr valign="top">
     <td><img src="pictures/grissom-tractor.webp" alt="The Grissom's tractor emitter charges, and the beam grabs the wrecked Bird of Prey"><br><b>Got you.</b> Her tractor emitter powers up and grabs what's left of the Bird of Prey.</td>
     <td><img src="pictures/grissom-warp.webp" alt="The Grissom's warp grilles light up, and she jumps to warp"><br><b>And off she goes.</b> Her warp grilles light up, and she's gone.</td>
@@ -207,6 +248,16 @@ In *Star Trek III*, one shot from a Bird of Prey was enough to finish the Grisso
 Yes, the little science ship wins this one.
 
 I staged the fight, but everything you see was recorded in the running game, on its original engine. The phaser shots and the launch of the torpedo are slowed down, and the tractor emitter charges at double speed.
+
+### The stress test
+
+I put 14 high-polygon ships in one battle, seven against seven, to see how much the old engine from 2000 can take.
+
+<p align="center"><img src="pictures/stress-test.webp" width="100%" alt="The Lexington fights a Senator and a Gladius in a battle with 14 ships"></p>
+
+There were a few dips, with some stretches in the 40s and the lowest at about 30, but it stayed playable the whole way through. Over twelve minutes it ran at about 57 frames a second on average.
+
+This is my own screen while I was playing, so you can see the new displays, too. The small number at the top left is the frame rate.
 
 ### The stations
 
@@ -244,6 +295,9 @@ Regula I was the first station with a new model, and now there are three. The tw
   <tr>
     <td colspan="2"><img src="pictures/explosion.webp" width="100%" alt="A photon torpedo shoots an engine off a K't'inga, then the whole ship explodes"><br><b>One torpedo, then the big one.</b> The K't'inga loses an engine and leaks plasma, and then the whole ship goes up. In a real fight she falls apart piece by piece first, so I skipped ahead a little here.</td>
   </tr>
+  <tr>
+    <td colspan="2"><img src="pictures/disruptors.webp" width="100%" alt="Klingon disruptors hitting the Okinawa, the original first and then mine"><br><b>Disruptors.</b> The original first, then mine. The bolts glow now, and when they hit, they burst into sparks and light up the Okinawa's hull. The clip is slowed down, because in the game it's over in a blink.</td>
+  </tr>
 </table>
 
 <details>
@@ -256,6 +310,24 @@ Regula I was the first station with a new model, and now there are three. The tw
   </tr>
 </table>
 </details>
+
+### Photon torpedoes that curve
+
+In the original, photon torpedoes flew in a straight line and never turned. In the shows they could home in. So now they do it here, too.
+
+<table>
+  <tr>
+    <td colspan="2"><img src="pictures/torpedo-curve.webp" width="100%" alt="A photon torpedo flies straight as in the original, then two new ones curve to the right and to the left"><br><b>Before and after.</b> They used to fly straight at the target. Now they swing out to one side and bend back onto it. The blue and orange lines are drawn in to show the path.</td>
+  </tr>
+  <tr valign="top">
+    <td width="50%"><img src="pictures/torpedo-close.webp" alt="A photon torpedo flies past the camera, then two hit the Lexington's shields"><br><b>Coming right at you.</b> One flies past the camera, and then you see them from the Lexington, the way the target does.</td>
+    <td width="50%"><img src="pictures/torpedo-trio.webp" alt="Photon torpedoes at game speed, then three ships firing together"><br><b>At game speed.</b> This is how fast it really goes. After that, three ships fire together.</td>
+  </tr>
+</table>
+
+They also turn after a moving target, but gently: two degrees at most. In test battles, 88 percent of them hit instead of 80. They fly twice as far now, too. Both sides get the same torpedoes, and you can switch the curve and the homing off separately in the options.
+
+All shots are slowed down, except the ones marked "At game speed".
 
 ### Plasma torpedoes
 
@@ -289,7 +361,7 @@ It's all filmed in the game, but I staged the flying for the camera. The clips r
   </tr>
   <tr valign="top">
     <td><img src="pictures/tractor-then-now.webp" alt="The original tractor beam and the new one, one after the other"><br><b>Then and now.</b> The beam from 2000, then mine.</td>
-    <td><img src="pictures/emitter-senator.jpg" alt="The tractor emitter under the bow of the Senator"><br><b>The Senator's emitter.</b> Eight ships have theirs so far: the Lexington, the Okinawa, the Grissom, the K't'inga, the B'rel, the Senator, the Gladius and the Preax. The others will get them one by one.</td>
+    <td><img src="pictures/emitter-senator.jpg" alt="The tractor emitter under the bow of the Senator"><br><b>The Senator's emitter.</b> Twelve ships have theirs so far: the Lexington, the Okinawa, the Grissom, the K't'inga, the B'rel, the Senator, the Gladius, the Preax and the four newest ones. The others will get them one by one.</td>
   </tr>
   <tr>
     <td colspan="2"><img src="pictures/tractor-flow.webp" width="100%" alt="A K't'inga holds the Grissom with a tractor beam that flows without a break"><br><b>The Klingon beam keeps flowing.</b> It used to pull, pause and pull again. One of you on Reddit wanted it to flow all the time, and you were right! If you like the old pulls better, they're still in the options.</td>
@@ -417,21 +489,37 @@ The first things you see, and then something you can play with. The save page an
   </tr>
 </table>
 
+## The Okinawa's Last Stand
+
+<p align="center">
+  <a href="https://www.reddit.com/r/StarTrekStarships/comments/1yu3a2o/"><img src="pictures/film.jpg" width="100%" alt="The U.S.S. Okinawa and the U.S.S. Grissom in space. Click to watch the film The Okinawa's Last Stand."></a>
+</p>
+
+This was my first short film, made inside the game itself, about two minutes long.
+
+The Okinawa and the little science ship Grissom are on a quiet cruise when the Klingons spring an ambush. The Grissom loses an engine, so the Okinawa turns back alone to buy her time to escape. There's no dialogue, only sound effects, so turn the sound on.
+
+**[▶ Watch it on Reddit](https://www.reddit.com/r/StarTrekStarships/comments/1yu3a2o/)**. *ENGAGE!*
+
 ## What's in the game today
 
 It's still very much a work in progress, but everything on this list is already in the game on my PC.
 
-- **Thirteen rebuilt ships:** the Okinawa, the Lexington, the Grissom, the K't'inga, the Bird of Prey, a jamming cruiser, the Preax, the Gladius, the Senator and the four Clydesdales. The rest of the fleet still has its original look for now.
-- **[Finer hulls](#finer-hulls)** for six of them, far past the old polygon limit.
+- **Seventeen rebuilt ships:** the Okinawa, the Lexington, the Grissom, the Akula, the Excelsior, the original Constitution, the K't'inga, the Bird of Prey, a jamming cruiser, the Preax, the Gladius, the Senator, the Tholian Ruby cruiser and the four Clydesdales. The rest of the fleet still has its original look for now.
+- **[Finer hulls](#finer-hulls)** for ten of them, far past the old polygon limit.
 - **Three rebuilt stations:** Regula I, a Klingon outpost and a Starfleet monitoring station, plus the sensor probes and mines around it.
 - **New weapon effects:** phasers, photon torpedoes, plasma torpedoes and disruptors, each with its own shield hits and scorch marks.
+- **[Photon torpedoes that curve](#photon-torpedoes-that-curve)**, turn after their target a little, and fly twice as far.
 - **New tractor beams**, a different one for each race, and a new look for the Lexington's special weapon, the QCB.
 - **New shields, explosions, warp jumps and cloaking.**
 - **A livelier galaxy:** a new star sky, a green Qo'noS with real weather, new suns, new black holes, and space hazards that can catch you if you're too slow. Planets, suns and nebulae also shine on your ship now.
 - **New menus:** the main menu, the simulator, the loading screen, the pause menu, the options, the save page and the debriefing.
 - **New displays** for all six races, with order menus you can actually read and their own alert looks and sounds.
 - **Captains who talk back:** Romulan and Federation captains now speak up in the middle of a fight.
-- **Easier controls:** fly with the mouse, WASD keys, and a camera that follows your target.
+- **Klingons who fight like Klingons:** they strike, turn away while they reload, and come back.
+- **New orders for your crew:** tell your helm which side to show, how close to fly and how bold to be. The engineer and the weapons officer have their own new panels, too.
+- **Your own battles:** in the simulator you can set the distance, the positions and how the enemies arrive, and save it all for later.
+- **Easier controls:** fly with the mouse, WASD keys or a gamepad, with a camera that follows your target.
 
 ## What's next
 
@@ -441,7 +529,6 @@ This is my to-do list, not a promise. The order can change, and I don't have dat
 - Testing the first campaign mission from start to finish. All of its ships and stations are new now.
 - A cleaned-up intro video
 - Finer hulls for more ships, the Bird of Prey and the Preax first
-- Better looking holes in the finer hulls when a ship takes damage
 
 **After that**
 - **A playable demo**
@@ -449,12 +536,26 @@ This is my to-do list, not a promise. The order can change, and I don't have dat
 **And on the list**
 - The rest of the campaign missions
 - More enemy captains with something to say: Klingon, Gorn, Tholian and Sha'kurian
-- Smarter enemies
+- Smarter captains for the other races, too
 - More space hazards
 - New gas giants, rings and nebulae
 - More ships!
 
 ## News
+
+### December 30, 2026
+
+- **[The second film is out!](#the-third-side)** The Third Side: six ships, one small science station, and voices this time.
+- **[The Akula is in the game.](#the-akula-then-and-now)** She got a full rebuild, with shuttle bays, new thrusters and a finer hull.
+- **Three more ships:** the Excelsior, the original Constitution, and the Ruby cruiser, my first Tholian ship. Pictures are coming.
+- **[Photon torpedoes curve now](#photon-torpedoes-that-curve)**, turn after their target a little, and fly twice as far.
+- **[A stress test with 14 ships](#the-stress-test)** in one battle. Big battles run faster now.
+- **Klingons fight like Klingons.** They strike, turn away while they reload, and come back.
+- **New orders** for the helm, the engineer and the weapons officer, each with a panel of their own.
+- **Gamepad support**, and battles you can set up and save in the simulator.
+- **More clips:** [the Senator's engines](#the-senator-up-close), [the Preax](#the-preax-up-close) and [the disruptors](#weapons-and-effects).
+
+I'm still testing most of this.
 
 ### December 29, 2026
 
@@ -522,8 +623,8 @@ All of this just went in, so I'm still testing it.
 ## Good to know
 
 - **Bring your own copy.** Nothing from the original game's files will be shared here, now or later.
-- **Made with AI.** I'm building this together with Claude, an AI. I decide how it should look and sound, and I test it in the game. The new voices are computer-made too, and none of them copies the original cast.
 - **The original game** was made by 14 Degrees East and published by Interplay in 2000. Thanks to them, and to the fans whose patches keep it running on modern PCs.
 - **This is an unofficial fan project.** It isn't connected to or endorsed by the owners of *Star Trek* or of the original game, and all of that belongs to them.
+- **How it's made.** Design, direction and play-testing by me, built with AI tools. The new voices are computer-made, and none of them copies the original cast.
 
 **Qapla'!** 🖖
