@@ -494,14 +494,14 @@ The first things you see, and then something you can play with. The save page an
 ## The Okinawa's Last Stand
 
 <p align="center">
-  <a href="https://www.reddit.com/r/StarTrekStarships/comments/1yu3a2o/"><img src="pictures/film.jpg" width="100%" alt="The U.S.S. Okinawa and the U.S.S. Grissom in space. Click to watch the film The Okinawa's Last Stand."></a>
+  <a href="https://youtu.be/CqKiNj1GPkU"><img src="pictures/film.jpg" width="100%" alt="The U.S.S. Okinawa and the U.S.S. Grissom in space. Click to watch the film The Okinawa's Last Stand."></a>
 </p>
 
 This was my first short film, made inside the game itself, about two minutes long.
 
 The Okinawa and the little science ship Grissom are on a quiet cruise when the Klingons spring an ambush. The Grissom loses an engine, so the Okinawa turns back alone to buy her time to escape. There's no dialogue, only sound effects, so turn the sound on.
 
-**[▶ Watch it on Reddit](https://www.reddit.com/r/StarTrekStarships/comments/1yu3a2o/)**. *ENGAGE!*
+**[▶ Watch it on YouTube](https://youtu.be/CqKiNj1GPkU)**. *ENGAGE!*
 
 ## What's in the game today
 
