@@ -7,7 +7,7 @@
 **A fan remaster of *Star Trek: Klingon Academy*, running in the original game engine from 2000.**
 
 <p align="center">
-  <img src="pictures/the-third-side.jpg" width="100%" alt="The Senator and the U.S.S. Lexington trade shots in front of a science station. The cover of the film The Third Side.">
+  <a href="https://www.facebook.com/reel/1001044712841934"><img src="pictures/the-third-side.jpg" width="100%" alt="The Senator and the U.S.S. Lexington trade shots in front of a science station. Click to watch the film The Third Side."></a>
 </p>
 
 Hey everyone, and welcome aboard! 🖖
@@ -33,7 +33,7 @@ This is just a silent taste of the battle. The film itself has voices and sound.
 
 It's filmed with the game's own engine. The ships, weapons, shields and tractor beams are the ones from the remaster. The planet and a few special scenes were made just for the film. Turn the sound on, and no spoilers, please!
 
-**The link to the whole film is coming soon.** *Red alert!*
+**[▶ Watch it with sound on Facebook](https://www.facebook.com/reel/1001044712841934)**. *Red alert!*
 
 ## Stardate unknown
 
