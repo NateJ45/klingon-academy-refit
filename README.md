@@ -253,6 +253,8 @@ I staged the fight, but everything you see was recorded in the running game, on 
 
 I put 14 high-polygon ships in one battle, seven against seven, to see how much the old engine from 2000 can take.
 
+**[▶ Watch the whole battle on Facebook](https://www.facebook.com/570772579/videos/1175167895328324/)**
+
 <p align="center"><img src="pictures/stress-test.webp" width="100%" alt="The Lexington fights a Senator and a Gladius in a battle with 14 ships"></p>
 
 There were a few dips, with some stretches in the 40s and the lowest at about 30, but it stayed playable the whole way through. Over twelve minutes it ran at about 57 frames a second on average.
