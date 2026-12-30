@@ -323,7 +323,7 @@ In the original, photon torpedoes flew in a straight line and never turned. In t
 
 <table>
   <tr>
-    <td colspan="2"><img src="pictures/torpedo-curve.webp" width="100%" alt="A photon torpedo flies straight as in the original, then two new ones curve to the right and to the left"><br><b>Before and after.</b> They used to fly straight at the target. Now they swing out to one side and bend back onto it. The blue and orange lines are drawn in to show the path.</td>
+    <td colspan="2"><img src="pictures/torpedo-curve.webp" width="100%" alt="A photon torpedo flies straight as in the original, two new ones bend round to targets at the side, and one goes straight at a target dead ahead"><br><b>Before and after.</b> They used to fly straight at the target. Now they leave straight along the tube. If the target is off to the side, they bend round to it. If it's dead ahead, they just go straight in. The blue and orange lines are drawn in to show the path.</td>
   </tr>
   <tr valign="top">
     <td width="50%"><img src="pictures/torpedo-close.webp" alt="A photon torpedo flies past the camera, then two hit the Lexington's shields"><br><b>Coming right at you.</b> One flies past the camera, and then you see them from the Lexington, the way the target does.</td>
@@ -333,7 +333,7 @@ In the original, photon torpedoes flew in a straight line and never turned. In t
 
 They also turn after a moving target, but gently: two degrees at most. In test battles, 88 percent of them hit instead of 80. They fly twice as far now, too. Both sides get the same torpedoes, and you can switch the curve and the homing off separately in the options.
 
-All shots are slowed down, except the ones marked "At game speed".
+The straight start is brand new and comes with my next build. All shots are slowed down, except the ones marked "At game speed".
 
 ### Plasma torpedoes
 
