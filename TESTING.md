@@ -23,6 +23,8 @@ These come from reading the mission scripts, so most of them still need someone 
 | 5 | Press Space during "We are surrounded!" | The ambush scene never finishes | Not yet |
 | 5 | Get detected, then be back at Gareth Nar within about 20 seconds | Two of the three ambush ships leave | Not yet |
 
+**Optional extra:** the [mission tester](https://github.com/NateJ45/klingon-academy-mission-tester) has a debug mode for the original game. It runs in a separate copy, shows the game's log while you play, and turns on the developer menu Interplay left in the game. Press Ctrl+F12 when something goes wrong and you get a picture and a report to paste into the bug form. It takes some setting up, so only try it if you're comfortable with that kind of thing.
+
 ## When the demo is out
 
 **Installing**
