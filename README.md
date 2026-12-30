@@ -628,4 +628,6 @@ All of this just went in, so I'm still testing it.
 - **The original game** was made by 14 Degrees East and published by Interplay in 2000. Thanks to them, and to the fans whose patches keep it running on modern PCs.
 - **This is an unofficial fan project.** It isn't connected to or endorsed by the owners of *Star Trek* or of the original game, and all of that belongs to them.
 
+*A beginning is a very delicate time. Know then that this began with one fan, an old disc from 2000, and tools its makers could only dream of.*
+
 **Qapla'!** 🖖
