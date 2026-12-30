@@ -627,6 +627,5 @@ All of this just went in, so I'm still testing it.
 - **Bring your own copy.** Nothing from the original game's files will be shared here, now or later.
 - **The original game** was made by 14 Degrees East and published by Interplay in 2000. Thanks to them, and to the fans whose patches keep it running on modern PCs.
 - **This is an unofficial fan project.** It isn't connected to or endorsed by the owners of *Star Trek* or of the original game, and all of that belongs to them.
-- **How it's made.** Design, direction and play-testing by me, built with AI tools. The new voices are computer-made, and none of them copies the original cast.
 
 **Qapla'!** 🖖
