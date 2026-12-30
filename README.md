@@ -225,7 +225,7 @@ I staged the fight, but everything was recorded in the actual game, still runnin
 
 In *Star Trek III*, one shot from a Bird of Prey was enough to finish the Grissom. I thought she deserved a rematch.
 
-**[▶ Watch it with sound on Reddit](https://www.reddit.com/r/StarTrekStarships/s/GqmJPe6fxD)**
+**[▶ Watch it with sound on YouTube](https://youtu.be/5LlogNIIH6I)**
 
 <table>
   <tr valign="top">
@@ -253,7 +253,7 @@ I staged the fight, but everything you see was recorded in the running game, on 
 
 I put 14 high-polygon ships in one battle, seven against seven, to see how much the old engine from 2000 can take.
 
-**[▶ Watch the whole battle on Facebook](https://www.facebook.com/570772579/videos/1175167895328324/)**
+**[▶ Watch the whole battle on YouTube](https://youtu.be/Cyo6KD4TYn8)**
 
 <p align="center"><img src="pictures/stress-test.webp" width="100%" alt="The Lexington fights a Senator and a Gladius in a battle with 14 ships"></p>
 
