@@ -104,6 +104,8 @@ The newest four are the Akula, the Excelsior, the original Constitution and the 
 
 #### The Senator up close
 
+**[▶ Watch it with sound on YouTube](https://youtu.be/WsNcti4RUNg)**
+
 <table>
   <tr valign="top">
     <td width="50%"><img src="pictures/senator-sun.jpg" alt="The Senator from behind, in front of a golden sun"><br>From behind, on her way to a golden sun.</td>
@@ -114,7 +116,7 @@ The newest four are the Akula, the Excelsior, the original Constitution and the 
     <td><img src="pictures/senator-plasma.webp" alt="The Senator fires a plasma torpedo at the K't'inga"><br>And then she says hello. The launch is in slow motion.</td>
   </tr>
   <tr>
-    <td colspan="2"><img src="pictures/senator-engines.webp" width="100%" alt="The Senator's warp nacelle and impulse engine: the original, mine, and the lines of the new model"><br><b>Her engines, then and now.</b> First a warp nacelle, then the impulse engine. You see the original from 2000, then mine, then the lines of the new model.</td>
+    <td colspan="2"><img src="pictures/senator-engines.webp" width="100%" alt="The Senator's warp nacelle and impulse engine: the original, mine, and the lines of the new model"><br><b>Her engines, then and now.</b> First a warp nacelle, then the impulse engine. You see the original from 2000, then mine, then the lines of the new model.<br><a href="https://youtu.be/Lpr-GTbZ8XY"><b>▶ Watch it with sound on YouTube</b></a></td>
   </tr>
 </table>
 
@@ -203,6 +205,8 @@ If you like the simpler hulls better, you can switch the finer ones off in the o
 ### The Akula, then and now
 
 The Akula never gets much love, so she got a full rebuild. Then I sent her straight into a scrap with a K't'inga.
+
+**[▶ Watch it with sound on YouTube](https://youtu.be/aRaN6v2lfgw)**
 
 <table>
   <tr valign="top">
@@ -298,7 +302,7 @@ Regula I was the first station with a new model, and now there are three. The tw
     <td colspan="2"><img src="pictures/explosion.webp" width="100%" alt="A photon torpedo shoots an engine off a K't'inga, then the whole ship explodes"><br><b>One torpedo, then the big one.</b> The K't'inga loses an engine and leaks plasma, and then the whole ship goes up. In a real fight she falls apart piece by piece first, so I skipped ahead a little here.</td>
   </tr>
   <tr>
-    <td colspan="2"><img src="pictures/disruptors.webp" width="100%" alt="Klingon disruptors hitting the Okinawa, the original first and then mine"><br><b>Disruptors.</b> The original first, then mine. The bolts glow now, and when they hit, they burst into sparks and light up the Okinawa's hull. The clip is slowed down, because in the game it's over in a blink.</td>
+    <td colspan="2"><img src="pictures/disruptors.webp" width="100%" alt="Klingon disruptors hitting the Okinawa, the original first and then mine"><br><b>Disruptors.</b> The original first, then mine. The bolts glow now, and when they hit, they burst into sparks and light up the Okinawa's hull. The clip is slowed down, because in the game it's over in a blink.<br><a href="https://youtu.be/U_ODPXzkY7U"><b>▶ Watch it with sound on YouTube</b></a></td>
   </tr>
 </table>
 
@@ -352,6 +356,8 @@ In the original, all six races shared the same beam. Now every race pulls in its
 
 It's all filmed in the game, but I staged the flying for the camera. The clips run a bit faster here. I'm still testing the beams.
 
+**[▶ Watch it with sound on YouTube](https://youtu.be/Wx4-HqfY4WI)**
+
 <table>
   <tr valign="top">
     <td width="50%"><img src="pictures/tractor-beams.webp" alt="The tractor beams of all six races"><br><b>Six races, six beams.</b> Starfleet, Klingon, Romulan, Gorn, Tholian and Sha'kurian. The Gorn beam wraps around you like a snake!</td>
@@ -366,7 +372,7 @@ It's all filmed in the game, but I staged the flying for the camera. The clips r
     <td><img src="pictures/emitter-senator.jpg" alt="The tractor emitter under the bow of the Senator"><br><b>The Senator's emitter.</b> Twelve ships have theirs so far: the Lexington, the Okinawa, the Grissom, the K't'inga, the B'rel, the Senator, the Gladius, the Preax and the four newest ones. The others will get them one by one.</td>
   </tr>
   <tr>
-    <td colspan="2"><img src="pictures/tractor-flow.webp" width="100%" alt="A K't'inga holds the Grissom with a tractor beam that flows without a break"><br><b>The Klingon beam keeps flowing.</b> It used to pull, pause and pull again. One of you on Reddit wanted it to flow all the time, and you were right! If you like the old pulls better, they're still in the options.</td>
+    <td colspan="2"><img src="pictures/tractor-flow.webp" width="100%" alt="A K't'inga holds the Grissom with a tractor beam that flows without a break"><br><b>The Klingon beam keeps flowing.</b> It used to pull, pause and pull again. One of you on Reddit wanted it to flow all the time, and you were right! If you like the old pulls better, they're still in the options.<br><a href="https://youtu.be/kFI5KgbYNpc"><b>▶ Watch it with sound on YouTube</b></a></td>
   </tr>
   <tr>
     <td colspan="2"><img src="pictures/qcb.webp" width="100%" alt="The Lexington fires her QCB at a K't'inga"><br><b>The Lexington's QCB.</b> Her special weapon rides on a tractor beam: it grabs the target, then sends five pulses of plasma down the beam and all over the shields. In the original it was a plain green tube.</td>
@@ -446,10 +452,10 @@ The original was quite sparse when it came to dangers in space, so I'm adding so
     <td><img src="pictures/sensors-out.webp" alt="The sensor scope full of static after a pulsar's beam hits the Okinawa"><br><b>No signal.</b> Get caught without shields, and each pass knocks out one of your systems for a few seconds. Here it's the sensors: the scope turns to static, and you lose your target.</td>
   </tr>
   <tr>
-    <td><img src="pictures/solar-flare.webp" alt="A solar flare reaching the ship"><br><b>Solar flares.</b> Your science officer spots one building, and then you've got a few seconds to get out of its way. If you don't, it slams into your shields, like it does to the K't'inga here. Enemy captains try to dodge it, too.</td>
+    <td><img src="pictures/solar-flare.webp" alt="A solar flare reaching the ship"><br><b>Solar flares.</b> Your science officer spots one building, and then you've got a few seconds to get out of its way. If you don't, it slams into your shields, like it does to the K't'inga here. Enemy captains try to dodge it, too.<br><a href="https://youtu.be/h5BpdbUD0f0"><b>▶ Watch it with sound on YouTube</b></a></td>
   </tr>
   <tr>
-    <td><img src="pictures/inside-a-flare.webp" width="100%" alt="The Lexington and a K't'inga inside a solar flare"><br><b>Inside a flare.</b> You can even fly through one. The fire tears at your shields, and without shields the bare hull burns.</td>
+    <td><img src="pictures/inside-a-flare.webp" width="100%" alt="The Lexington and a K't'inga inside a solar flare"><br><b>Inside a flare.</b> You can even fly through one. The fire tears at your shields, and without shields the bare hull burns.<br><a href="https://youtu.be/Mojzg2AOvSY"><b>▶ Watch it with sound on YouTube</b></a></td>
   </tr>
 </table>
 
@@ -460,6 +466,8 @@ Nebulae, gas giants, asteroid belts and suns also break up your viewscreen, each
 ![The Okinawa burning into the atmosphere of Qo'noS, first the original game beside the Refit, then a close-up of the straining shield](pictures/atmospheric-entry.webp)
 
 In the original you could fly into a planet's atmosphere, but you only got some fog and a flicker of your shields. Now the air burns. The fire builds with your speed and with how deep you go, the shields strain at full impulse, and without shields the bare hull burns instead. Qo'noS has weather now, too: clouds you fly through, storms with lightning, sunsets, and city lights on the night side.
+
+**[▶ Watch it with sound on YouTube](https://youtu.be/M1-gFvRlwnA)**
 
 ### The displays
 
@@ -620,7 +628,7 @@ All of this just went in, so I'm still testing it.
 
 - Click **Watch** at the top of this page, then **Custom**, then **Releases**. GitHub will tell you when I post an update.
 - Click **⭐ Star** to find this page again.
-- Is there a ship you'd love to see next? Tell me [on Reddit](https://www.reddit.com/r/StarTrekStarships/comments/1yu3a2o/).
+- Is there a ship you'd love to see next? Tell me [on YouTube](https://www.youtube.com/@RefitShipyards).
 
 ## Good to know
 
