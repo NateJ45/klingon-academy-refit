@@ -321,6 +321,8 @@ Regula I was the first station with a new model, and now there are three. The tw
 
 In the original, photon torpedoes flew in a straight line and never turned. In the shows they could home in. So now they do it here, too.
 
+**[▶ Watch it with sound on YouTube](https://youtu.be/npRN9VEf9oM)**
+
 <table>
   <tr>
     <td colspan="2"><img src="pictures/torpedo-curve.webp" width="100%" alt="A photon torpedo flies straight as in the original, two new ones bend round to targets at the side, and one goes straight at a target dead ahead"><br><b>Before and after.</b> They used to fly straight at the target. Now they leave straight along the tube. If the target is off to the side, they bend round to it. If it's dead ahead, they just go straight in. The blue and orange lines are drawn in to show the path.</td>
